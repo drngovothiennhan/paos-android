@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Sinh từ tools/icon-app.py -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt" android:width="56dp" android:height="56dp" android:viewportWidth="96" android:viewportHeight="96">
+    <path android:pathData="M34,0h28a34,34 0 0 1 34,34v28a34,34 0 0 1 -34,34h-28a34,34 0 0 1 -34,-34v-28a34,34 0 0 1 34,-34z"><aapt:attr name="android:fillColor"><gradient android:type="linear" android:startX="20" android:startY="0" android:endX="70" android:endY="96" android:startColor="#A66FD2FF" android:endColor="#D91C5FE0"/></aapt:attr></path>
+    <path android:pathData="M34,2H62a32,32 0 0 1 32,32v6C70,50 26,50 2,40v-6A32,32 0 0 1 34,2z"><aapt:attr name="android:fillColor"><gradient android:type="linear" android:startX="48" android:startY="0" android:endX="48" android:endY="46" android:startColor="#99FFFFFF" android:endColor="#14FFFFFF"/></aapt:attr></path>
+    <path android:pathData="M34,1.5h28a32.5,32.5 0 0 1 32.5,32.5v28a32.5,32.5 0 0 1 -32.5,32.5h-28a32.5,32.5 0 0 1 -32.5,-32.5v-28a32.5,32.5 0 0 1 32.5,-32.5z" android:strokeColor="#CCFFFFFF" android:strokeWidth="3"/>
+    <group android:scaleX="0.88" android:scaleY="0.88" android:pivotX="48" android:pivotY="48">
+    <path android:pathData="M18,48a30,30 0 1 0 60,0a30,30 0 1 0 -60,0z"><aapt:attr name="android:fillColor"><gradient android:type="linear" android:startX="20" android:startY="16" android:endX="70" android:endY="80" android:startColor="#F2FFFFFF" android:endColor="#F2FFFFFF"/></aapt:attr></path>
+    <path android:pathData="M18,48h60M23,33h50M23,63h50" android:strokeColor="#316EE3" android:strokeWidth="3.6" android:strokeLineCap="round" android:strokeLineJoin="round"/>
+    <path android:pathData="M48,18c-17,16 -17,44 0,60c17,-16 17,-44 0,-60z" android:strokeColor="#316EE3" android:strokeWidth="3.6" android:strokeLineCap="round" android:strokeLineJoin="round"/>
+    <path android:fillColor="#FFE27A" android:pathData="M56,54l24,10l-10,4l-4,10z"/>
+    </group>
+</vector>

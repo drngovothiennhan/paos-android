@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:shortcutId="voice_cmd"
+        android:enabled="true"
+        android:icon="@drawable/ic_shortcut_mic"
+        android:shortcutShortLabel="@string/sc_voice_short"
+        android:shortcutLongLabel="@string/sc_voice_long">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetPackage="com.drtamphuc.aiteam"
+            android:targetClass="com.drtamphuc.aiteam.MainWebActivity"
+            android:data="https://ai.drtamphuc.com/?voice=1" />
+    </shortcut>
+    <shortcut
+        android:shortcutId="ghi_am_hop"
+        android:enabled="true"
+        android:icon="@drawable/ic_shortcut_mic"
+        android:shortcutShortLabel="@string/sc_hop_short"
+        android:shortcutLongLabel="@string/sc_hop_long">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetPackage="com.drtamphuc.aiteam"
+            android:targetClass="com.drtamphuc.aiteam.os.OsActivity"
+            android:data="aiteam://os/record" />
+    </shortcut>
+    <shortcut
+        android:shortcutId="floating_assist"
+        android:enabled="true"
+        android:icon="@mipmap/ic_launcher"
+        android:shortcutShortLabel="@string/sc_bubble_short"
+        android:shortcutLongLabel="@string/sc_bubble_long">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetPackage="com.drtamphuc.aiteam"
+            android:targetClass="com.drtamphuc.aiteam.QuickAssistActivity" />
+    </shortcut>
+    <shortcut
+        android:shortcutId="pc_screen"
+        android:enabled="true"
+        android:icon="@mipmap/ic_launcher"
+        android:shortcutShortLabel="@string/sc_screen_short"
+        android:shortcutLongLabel="@string/sc_screen_long">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetPackage="com.drtamphuc.aiteam"
+            android:targetClass="com.drtamphuc.aiteam.MainWebActivity"
+            android:data="https://ai.drtamphuc.com/#/pc" />
+    </shortcut>
+    <shortcut
+        android:shortcutId="phone_agent"
+        android:enabled="true"
+        android:icon="@mipmap/ic_launcher"
+        android:shortcutShortLabel="@string/sc_phone_short"
+        android:shortcutLongLabel="@string/sc_phone_long">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetPackage="com.drtamphuc.aiteam"
+            android:targetClass="com.drtamphuc.aiteam.PhoneSetupActivity" />
+    </shortcut>
+</shortcuts>

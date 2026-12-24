@@ -1,0 +1,10 @@
+HSPLcom/drtamphuc/aiteam/os/launcher/**;->**(**)**
+HSPLcom/drtamphuc/aiteam/os/ui/**;->**(**)**
+HSPLcom/drtamphuc/aiteam/os/OsActivity;->**(**)**
+Lcom/drtamphuc/aiteam/os/launcher/**;
+Lcom/drtamphuc/aiteam/os/ui/**;
+Lcom/drtamphuc/aiteam/os/OsActivity;
+HSPLandroidx/compose/foundation/pager/**;->**(**)**
+HSPLandroidx/compose/foundation/lazy/**;->**(**)**
+HSPLandroidx/compose/foundation/gestures/**;->**(**)**
+HSPLandroidx/compose/animation/core/**;->**(**)**

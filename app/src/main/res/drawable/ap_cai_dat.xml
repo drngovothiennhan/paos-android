@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Sinh từ tools/icon-app.py -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt" android:width="56dp" android:height="56dp" android:viewportWidth="96" android:viewportHeight="96">
+    <path android:pathData="M27,0h42a27,27 0 0 1 27,27v42a27,27 0 0 1 -27,27h-42a27,27 0 0 1 -27,-27v-42a27,27 0 0 1 27,-27z"><aapt:attr name="android:fillColor"><gradient android:type="linear" android:startX="20" android:startY="0" android:endX="70" android:endY="96" android:startColor="#A9B7CB" android:endColor="#4A5A74"/></aapt:attr></path>
+    <group android:translateY="1.6"><path android:fillColor="#2A000000" android:pathData="M78.14,42.76L70.8,46.94L70.8,53.06L78.14,57.24L74.43,66.2L66.28,63.95L61.95,68.28L64.2,76.43L55.24,80.14L51.06,72.8L44.94,72.8L40.76,80.14L31.8,76.43L34.05,68.28L29.72,63.95L21.57,66.2L17.86,57.24L25.2,53.06L25.2,46.94L17.86,42.76L21.57,33.8L29.72,36.05L34.05,31.72L31.8,23.57L40.76,19.86L44.94,27.2L51.06,27.2L55.24,19.86L64.2,23.57L61.95,31.72L66.28,36.05L74.43,33.8z"/></group>
+    <path android:pathData="M78.14,40.76L70.8,44.94L70.8,51.06L78.14,55.24L74.43,64.2L66.28,61.95L61.95,66.28L64.2,74.43L55.24,78.14L51.06,70.8L44.94,70.8L40.76,78.14L31.8,74.43L34.05,66.28L29.72,61.95L21.57,64.2L17.86,55.24L25.2,51.06L25.2,44.94L17.86,40.76L21.57,31.8L29.72,34.05L34.05,29.72L31.8,21.57L40.76,17.86L44.94,25.2L51.06,25.2L55.24,17.86L64.2,21.57L61.95,29.72L66.28,34.05L74.43,31.8z"><aapt:attr name="android:fillColor"><gradient android:type="linear" android:startX="20" android:startY="16" android:endX="70" android:endY="80" android:startColor="#FFFFFF" android:endColor="#DCE4F0"/></aapt:attr></path>
+    <path android:fillColor="#EEF3FA" android:pathData="M25,48a23,23 0 1 0 46,0a23,23 0 1 0 -46,0z"/>
+    <path android:fillColor="#4A5A74" android:pathData="M36,48a12,12 0 1 0 24,0a12,12 0 1 0 -24,0z"/>
+    <path android:fillColor="#7FE3FF" android:pathData="M42,48a6,6 0 1 0 12,0a6,6 0 1 0 -12,0z"/>
+</vector>

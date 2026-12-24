@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Sinh từ tools/icon-app.py -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt" android:width="56dp" android:height="56dp" android:viewportWidth="96" android:viewportHeight="96">
+    <path android:pathData="M28,0h40a28,28 0 0 1 28,28v40a28,28 0 0 1 -28,28h-40a28,28 0 0 1 -28,-28v-40a28,28 0 0 1 28,-28z"><aapt:attr name="android:fillColor"><gradient android:type="linear" android:startX="20" android:startY="0" android:endX="70" android:endY="96" android:startColor="#1B1650" android:endColor="#0A0A24"/></aapt:attr></path>
+    <path android:pathData="M28,2.5h40a25.5,25.5 0 0 1 25.5,25.5v40a25.5,25.5 0 0 1 -25.5,25.5h-40a25.5,25.5 0 0 1 -25.5,-25.5v-40a25.5,25.5 0 0 1 25.5,-25.5z" android:strokeWidth="5"><aapt:attr name="android:strokeColor"><gradient android:type="linear" android:startX="0" android:startY="0" android:endX="96" android:endY="96" android:startColor="#22D3EE" android:endColor="#D946EF"/></aapt:attr></path>
+    <group android:scaleX="0.84" android:scaleY="0.84" android:pivotX="48" android:pivotY="48">
+    <path android:pathData="M25,26h36a9,9 0 0 1 9,9v32a9,9 0 0 1 -9,9h-36a9,9 0 0 1 -9,-9v-32a9,9 0 0 1 9,-9z"><aapt:attr name="android:fillColor"><gradient android:type="linear" android:startX="20" android:startY="16" android:endX="70" android:endY="80" android:startColor="#FF9AC6" android:endColor="#FF9AC6"/></aapt:attr></path>
+    <path android:pathData="M26,31h34a5,5 0 0 1 5,5v30a5,5 0 0 1 -5,5h-34a5,5 0 0 1 -5,-5v-30a5,5 0 0 1 5,-5z"><aapt:attr name="android:fillColor"><gradient android:type="linear" android:startX="20" android:startY="16" android:endX="70" android:endY="80" android:startColor="#FDE047" android:endColor="#D07BFF"/></aapt:attr></path>
+    <path android:fillColor="#56365F" android:pathData="M21,63l14,-15l12,12l7,-6l11,10v2a5,5 0 0 1 -5,5h-34a5,5 0 0 1 -5,-5z"/>
+    <path android:pathData="M48,58L70,36" android:strokeColor="#2A1D44" android:strokeWidth="8" android:strokeLineCap="round" android:strokeLineJoin="round"/>
+    <path android:pathData="M66,40L71,35" android:strokeColor="#FF9AC6" android:strokeWidth="8" android:strokeLineCap="round" android:strokeLineJoin="round"/>
+    <path android:fillColor="#FDE047" android:pathData="M77,11Q79.2,19.8 88,22Q79.2,24.2 77,33Q74.8,24.2 66,22Q74.8,19.8 77,11z"/>
+    <path android:pathData="M58,12Q59.2,16.8 64,18Q59.2,19.2 58,24Q56.8,19.2 52,18Q56.8,16.8 58,12z"><aapt:attr name="android:fillColor"><gradient android:type="linear" android:startX="20" android:startY="16" android:endX="70" android:endY="80" android:startColor="#FF9AC6" android:endColor="#FF9AC6"/></aapt:attr></path>
+    </group>
+</vector>

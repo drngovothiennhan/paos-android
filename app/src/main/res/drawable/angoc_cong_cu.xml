@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Sinh từ tools/icon-app.py -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt" android:width="56dp" android:height="56dp" android:viewportWidth="96" android:viewportHeight="96">
+    <path android:pathData="M30,0h36a30,30 0 0 1 30,30v36a30,30 0 0 1 -30,30h-36a30,30 0 0 1 -30,-30v-36a30,30 0 0 1 30,-30z"><aapt:attr name="android:fillColor"><gradient android:type="linear" android:startX="20" android:startY="0" android:endX="70" android:endY="96" android:startColor="#F2FBF6" android:endColor="#C5E6D8"/></aapt:attr></path>
+    <path android:pathData="M30,1h36a29,29 0 0 1 29,29v36a29,29 0 0 1 -29,29h-36a29,29 0 0 1 -29,-29v-36a29,29 0 0 1 29,-29z" android:strokeColor="#8CC7B1" android:strokeWidth="2"/>
+    <group android:scaleX="0.94" android:scaleY="0.94" android:pivotX="48" android:pivotY="48">
+    <path android:pathData="M24,74L56,42" android:strokeColor="#C4DFD7" android:strokeWidth="10" android:strokeLineCap="round" android:strokeLineJoin="round"/>
+    <path android:pathData="M24,72L56,40" android:strokeColor="#0B6B58" android:strokeWidth="9" android:strokeLineCap="round" android:strokeLineJoin="round"/>
+    <path android:pathData="M49,47L56,40" android:strokeColor="#E2A72E" android:strokeWidth="9" android:strokeLineCap="round" android:strokeLineJoin="round"/>
+    <path android:fillColor="#E2A72E" android:pathData="M68,14Q70.8,25.2 82,28Q70.8,30.8 68,42Q65.2,30.8 54,28Q65.2,25.2 68,14z"/>
+    <path android:fillColor="#0B6B58" android:pathData="M40,15Q41.8,22.2 49,24Q41.8,25.8 40,33Q38.2,25.8 31,24Q38.2,22.2 40,15z"/>
+    <path android:fillColor="#126F5D" android:pathData="M74,47Q75.8,54.2 83,56Q75.8,57.8 74,65Q72.2,57.8 65,56Q72.2,54.2 74,47z"/>
+    </group>
+</vector>

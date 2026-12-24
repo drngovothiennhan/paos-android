@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Sinh từ tools/icon-app.py -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt" android:width="56dp" android:height="56dp" android:viewportWidth="96" android:viewportHeight="96">
+    <path android:pathData="M27,0h42a27,27 0 0 1 27,27v42a27,27 0 0 1 -27,27h-42a27,27 0 0 1 -27,-27v-42a27,27 0 0 1 27,-27z"><aapt:attr name="android:fillColor"><gradient android:type="linear" android:startX="20" android:startY="0" android:endX="70" android:endY="96" android:startColor="#4B5B78" android:endColor="#141B2D"/></aapt:attr></path>
+    <group android:rotation="-9" android:pivotX="48" android:pivotY="42"><path android:fillColor="#FFFFFF" android:pathData="M21,24h54a3,3 0 0 1 3,3v7a3,3 0 0 1 -3,3h-54a3,3 0 0 1 -3,-3v-7a3,3 0 0 1 3,-3z"/></group>
+    <group android:rotation="-9" android:pivotX="48" android:pivotY="42"><path android:fillColor="#FF4D5E" android:pathData="M26,24h11l-6,13h-11zM48,24h11l-6,13h-11zM69,24h9v13h-15z"/></group>
+    <group android:translateY="1.6"><path android:fillColor="#2A000000" android:pathData="M25,41h46a7,7 0 0 1 7,7v24a7,7 0 0 1 -7,7h-46a7,7 0 0 1 -7,-7v-24a7,7 0 0 1 7,-7z"/></group>
+    <path android:pathData="M25,39h46a7,7 0 0 1 7,7v24a7,7 0 0 1 -7,7h-46a7,7 0 0 1 -7,-7v-24a7,7 0 0 1 7,-7z"><aapt:attr name="android:fillColor"><gradient android:type="linear" android:startX="20" android:startY="16" android:endX="70" android:endY="80" android:startColor="#FFFFFF" android:endColor="#DDE3F0"/></aapt:attr></path>
+    <path android:fillColor="#FF4D5E" android:pathData="M42,49l16,9l-16,9z"/>
+</vector>

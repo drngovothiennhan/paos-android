@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Sinh từ tools/icon-app.py -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt" android:width="56dp" android:height="56dp" android:viewportWidth="96" android:viewportHeight="96">
+    <path android:pathData="M0,48a48,48 0 1 0 96,0a48,48 0 1 0 -96,0z"><aapt:attr name="android:fillColor"><gradient android:type="linear" android:startX="20" android:startY="0" android:endX="70" android:endY="96" android:startColor="#B8402F" android:endColor="#7C2219"/></aapt:attr></path>
+    <path android:pathData="M4,48a44,44 0 1 0 88,0a44,44 0 1 0 -88,0z" android:strokeColor="#F3D9A4" android:strokeWidth="2.2"/>
+    <path android:pathData="M8.5,48a39.5,39.5 0 1 0 79,0a39.5,39.5 0 1 0 -79,0z" android:strokeColor="#F3D9A4" android:strokeWidth="1"/>
+    <group android:scaleX="0.7" android:scaleY="0.7" android:pivotX="48" android:pivotY="48">
+    <path android:pathData="M48,30C39,23 28,20 17,21v44c11,-1 22,2 31,9z"><aapt:attr name="android:fillColor"><gradient android:type="linear" android:startX="20" android:startY="16" android:endX="70" android:endY="80" android:startColor="#FFF3DC" android:endColor="#FEF1DA"/></aapt:attr></path>
+    <path android:pathData="M48,30c9,-7 20,-10 31,-9v44c-11,-1 -22,2 -31,9z"><aapt:attr name="android:fillColor"><gradient android:type="linear" android:startX="20" android:startY="16" android:endX="70" android:endY="80" android:startColor="#FFF3DC" android:endColor="#EFD9C4"/></aapt:attr></path>
+    <path android:pathData="M26,34q8,0 14,4M26,46q8,0 14,4" android:strokeColor="#C49584" android:strokeWidth="3.6" android:strokeLineCap="round" android:strokeLineJoin="round"/>
+    <path android:fillColor="#CCA291" android:pathData="M60,21l11,-1v22l-5.5,-4.5L60,43z"/>
+    </group>
+</vector>

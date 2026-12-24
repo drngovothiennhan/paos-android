@@ -1,0 +1,387 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Widget LỚN (4×4): đầy đủ tính năng -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/widget_bg"
+    android:orientation="vertical"
+    android:padding="13dp">
+
+    <!-- Đầu: lời chào + đồng hồ sống + nút -->
+    <LinearLayout
+        android:id="@+id/w_header"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <ImageView
+            android:layout_width="34dp"
+            android:layout_height="34dp"
+            android:src="@mipmap/ic_launcher_round"
+            android:contentDescription="@string/app_name" />
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginStart="9dp"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/w_greet"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:singleLine="true"
+                android:ellipsize="end"
+                android:text="Chào sếp · AI Team"
+                android:textColor="#2DD4BF"
+                android:textSize="14sp"
+                android:textStyle="bold" />
+
+            <TextClock
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:format12Hour="HH:mm · EEEE dd/MM"
+                android:format24Hour="HH:mm · EEEE dd/MM"
+                android:singleLine="true"
+                android:textColor="#C9DDD8"
+                android:textSize="11.5sp" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/w_btn_phone"
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:layout_marginEnd="6dp"
+            android:background="@drawable/widget_btn_soft"
+            android:gravity="center"
+            android:text="📱"
+            android:textSize="14sp" />
+
+        <TextView
+            android:id="@+id/w_btn_refresh"
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:background="@drawable/widget_btn_soft"
+            android:gravity="center"
+            android:text="↻"
+            android:textColor="#EDF5F3"
+            android:textSize="15sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+    <!-- Năng lượng trưởng nhóm -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="9dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <TextView
+            android:id="@+id/w_energy_label"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:singleLine="true"
+            android:ellipsize="end"
+            android:text="⚡ Trưởng nhóm"
+            android:textColor="#EDF5F3"
+            android:textSize="11.5sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/w_energy_pct"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="--%"
+            android:textColor="#A3E635"
+            android:textSize="11.5sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+    <ProgressBar
+        android:id="@+id/w_energy_bar"
+        style="?android:attr/progressBarStyleHorizontal"
+        android:layout_width="match_parent"
+        android:layout_height="6dp"
+        android:layout_marginTop="4dp"
+        android:max="100"
+        android:progress="100"
+        android:progressDrawable="@drawable/widget_progress" />
+
+    <!-- Chấm trạng thái từng AI -->
+    <TextView
+        android:id="@+id/w_team"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:singleLine="true"
+        android:ellipsize="end"
+        android:text="● Claude ● ChatGPT ● Antigravity ● Copilot ● DeepSeek"
+        android:textColor="#8AA39D"
+        android:textSize="11sp" />
+
+    <!-- Thẻ tự lật: hôm nay / kết quả mới nhất / lịch nhắc -->
+    <ViewFlipper
+        android:id="@+id/w_flipper"
+        android:layout_width="match_parent"
+        android:layout_height="58dp"
+        android:layout_marginTop="8dp"
+        android:autoStart="true"
+        android:flipInterval="6000"
+        android:inAnimation="@android:anim/fade_in"
+        android:outAnimation="@android:anim/fade_out">
+
+        <TextView
+            android:id="@+id/w_today"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@drawable/widget_card"
+            android:gravity="center_vertical"
+            android:padding="9dp"
+            android:maxLines="2"
+            android:ellipsize="end"
+            android:text="🌿 Chạm ↻ để tải tiết khí hôm nay"
+            android:textColor="#A7E3B4"
+            android:textSize="11.5sp" />
+
+        <TextView
+            android:id="@+id/w_latest"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@drawable/widget_card"
+            android:gravity="center_vertical"
+            android:padding="9dp"
+            android:maxLines="2"
+            android:ellipsize="end"
+            android:text="✅ Chưa có kết quả mới"
+            android:textColor="#EDF5F3"
+            android:textSize="11.5sp" />
+
+        <TextView
+            android:id="@+id/w_summary"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@drawable/widget_card"
+            android:gravity="center_vertical"
+            android:padding="9dp"
+            android:maxLines="2"
+            android:ellipsize="end"
+            android:text="⏰ Chưa có lịch nhắc"
+            android:textColor="#FDE68A"
+            android:textSize="11.5sp" />
+    </ViewFlipper>
+
+    <!-- Việc AI đang làm + tiến độ -->
+    <LinearLayout
+        android:id="@+id/w_job_box"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="7dp"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/w_job"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:singleLine="true"
+            android:ellipsize="end"
+            android:text="⚙️ Đang làm…"
+            android:textColor="#BFDBFE"
+            android:textSize="11.5sp" />
+
+        <ProgressBar
+            android:id="@+id/w_job_bar"
+            style="?android:attr/progressBarStyleHorizontal"
+            android:layout_width="match_parent"
+            android:layout_height="4dp"
+            android:layout_marginTop="3dp"
+            android:max="100"
+            android:progress="30"
+            android:progressDrawable="@drawable/widget_progress_job" />
+    </LinearLayout>
+
+    <!-- Chip: mail, chờ duyệt, nước -->
+    <LinearLayout
+        android:id="@+id/w_focus_row"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="7dp"
+        android:orientation="horizontal">
+
+        <TextView
+            android:id="@+id/w_chip_mail"
+            android:layout_width="0dp"
+            android:layout_height="28dp"
+            android:layout_weight="1"
+            android:layout_marginEnd="5dp"
+            android:background="@drawable/widget_btn_soft"
+            android:gravity="center"
+            android:paddingStart="5dp"
+            android:paddingEnd="5dp"
+            android:singleLine="true"
+            android:ellipsize="end"
+            android:text="📬 Mail"
+            android:textColor="#EDF5F3"
+            android:textSize="11sp" />
+
+        <TextView
+            android:id="@+id/w_chip_outbox"
+            android:layout_width="0dp"
+            android:layout_height="28dp"
+            android:layout_weight="1"
+            android:layout_marginEnd="5dp"
+            android:background="@drawable/widget_btn_soft"
+            android:gravity="center"
+            android:paddingStart="5dp"
+            android:paddingEnd="5dp"
+            android:singleLine="true"
+            android:ellipsize="end"
+            android:text="📤 0 chờ duyệt"
+            android:textColor="#EDF5F3"
+            android:textSize="11sp" />
+
+        <TextView
+            android:id="@+id/w_chip_water"
+            android:layout_width="0dp"
+            android:layout_height="28dp"
+            android:layout_weight="0.8"
+            android:background="@drawable/widget_btn_soft"
+            android:gravity="center"
+            android:singleLine="true"
+            android:ellipsize="end"
+            android:text="💧 0/8"
+            android:textColor="#7DD3FC"
+            android:textSize="11sp" />
+    </LinearLayout>
+
+    <!-- Thông báo mạng xã hội -->
+    <LinearLayout
+        android:id="@+id/w_social_box"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:layout_marginTop="7dp"
+        android:background="@drawable/widget_card"
+        android:orientation="vertical"
+        android:paddingStart="9dp"
+        android:paddingEnd="9dp"
+        android:paddingTop="7dp"
+        android:paddingBottom="7dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/w_social_badges"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:singleLine="true"
+                android:ellipsize="end"
+                android:text="🔔 Mạng xã hội"
+                android:textColor="#2DD4BF"
+                android:textSize="11.5sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/w_btn_social_ai"
+                android:layout_width="wrap_content"
+                android:layout_height="24dp"
+                android:layout_marginStart="6dp"
+                android:background="@drawable/widget_btn_primary"
+                android:gravity="center"
+                android:paddingStart="8dp"
+                android:paddingEnd="8dp"
+                android:text="✨ Tóm tắt"
+                android:textColor="#FFFFFF"
+                android:textSize="11sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/w_btn_social_clear"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:layout_marginStart="5dp"
+                android:background="@drawable/widget_btn_soft"
+                android:gravity="center"
+                android:text="✓"
+                android:textColor="#A7C4BD"
+                android:textSize="12sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/w_social_list"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_marginTop="4dp"
+            android:maxLines="3"
+            android:ellipsize="end"
+            android:lineSpacingExtra="2dp"
+            android:text="Chạm để bật quyền đọc thông báo cho AI Team."
+            android:textColor="#D7ECE7"
+            android:textSize="11.5sp" />
+    </LinearLayout>
+
+    <!-- Hàng nút -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:orientation="horizontal">
+
+        <TextView
+            android:id="@+id/w_btn_voice"
+            android:layout_width="0dp"
+            android:layout_height="38dp"
+            android:layout_weight="1.1"
+            android:layout_marginEnd="5dp"
+            android:background="@drawable/widget_btn_glow"
+            android:gravity="center"
+            android:text="🎙️ Nói"
+            android:textColor="#FFFFFF"
+            android:textSize="12.5sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/w_btn_ask"
+            android:layout_width="0dp"
+            android:layout_height="38dp"
+            android:layout_weight="1"
+            android:layout_marginEnd="5dp"
+            android:background="@drawable/widget_btn_soft"
+            android:gravity="center"
+            android:text="💬 Hỏi"
+            android:textColor="#EDF5F3"
+            android:textSize="12sp" />
+
+        <TextView
+            android:id="@+id/w_btn_note"
+            android:layout_width="0dp"
+            android:layout_height="38dp"
+            android:layout_weight="1"
+            android:layout_marginEnd="5dp"
+            android:background="@drawable/widget_btn_soft"
+            android:gravity="center"
+            android:text="📝 Nhớ"
+            android:textColor="#2DD4BF"
+            android:textSize="12sp" />
+
+        <TextView
+            android:id="@+id/w_btn_bubble"
+            android:layout_width="0dp"
+            android:layout_height="38dp"
+            android:layout_weight="1"
+            android:background="@drawable/widget_btn_soft"
+            android:gravity="center"
+            android:text="🖥️ PC"
+            android:textColor="#EDF5F3"
+            android:textSize="12sp" />
+    </LinearLayout>
+</LinearLayout>

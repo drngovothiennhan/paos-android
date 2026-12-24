@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Sinh từ tools/icon-app.py -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt" android:width="56dp" android:height="56dp" android:viewportWidth="96" android:viewportHeight="96">
+    <path android:pathData="M0,48a48,48 0 1 0 96,0a48,48 0 1 0 -96,0z"><aapt:attr name="android:fillColor"><gradient android:type="linear" android:startX="20" android:startY="0" android:endX="70" android:endY="96" android:startColor="#B8402F" android:endColor="#7C2219"/></aapt:attr></path>
+    <path android:pathData="M4,48a44,44 0 1 0 88,0a44,44 0 1 0 -88,0z" android:strokeColor="#F3D9A4" android:strokeWidth="2.2"/>
+    <path android:pathData="M8.5,48a39.5,39.5 0 1 0 79,0a39.5,39.5 0 1 0 -79,0z" android:strokeColor="#F3D9A4" android:strokeWidth="1"/>
+    <group android:scaleX="0.7" android:scaleY="0.7" android:pivotX="48" android:pivotY="48">
+    <path android:fillColor="#FFF3DC" android:pathData="M25,26h36a9,9 0 0 1 9,9v32a9,9 0 0 1 -9,9h-36a9,9 0 0 1 -9,-9v-32a9,9 0 0 1 9,-9z"/>
+    <path android:pathData="M26,31h34a5,5 0 0 1 5,5v30a5,5 0 0 1 -5,5h-34a5,5 0 0 1 -5,-5v-30a5,5 0 0 1 5,-5z"><aapt:attr name="android:fillColor"><gradient android:type="linear" android:startX="20" android:startY="16" android:endX="70" android:endY="80" android:startColor="#F0B94A" android:endColor="#E3C7B3"/></aapt:attr></path>
+    <path android:fillColor="#A56457" android:pathData="M21,63l14,-15l12,12l7,-6l11,10v2a5,5 0 0 1 -5,5h-34a5,5 0 0 1 -5,-5z"/>
+    <path android:pathData="M48,58L70,36" android:strokeColor="#802920" android:strokeWidth="8" android:strokeLineCap="round" android:strokeLineJoin="round"/>
+    <path android:pathData="M66,40L71,35" android:strokeColor="#FFF3DC" android:strokeWidth="8" android:strokeLineCap="round" android:strokeLineJoin="round"/>
+    <path android:fillColor="#F0B94A" android:pathData="M77,11Q79.2,19.8 88,22Q79.2,24.2 77,33Q74.8,24.2 66,22Q74.8,19.8 77,11z"/>
+    <path android:fillColor="#FFF3DC" android:pathData="M58,12Q59.2,16.8 64,18Q59.2,19.2 58,24Q56.8,19.2 52,18Q56.8,16.8 58,12z"/>
+    </group>
+</vector>

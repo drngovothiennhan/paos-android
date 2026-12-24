@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Lớp phủ cho bản công khai (-PcongKhai). Xem build.gradle.
+     Gỡ các quyền/dịch vụ mà Play Protect hay coi là nguy hiểm với app cài ngoài cửa hàng,
+     để cài và tự cập nhật không bị chặn: Trợ năng, Đọc thông báo, chụp màn hình,
+     ghi cài đặt bảo mật, thống kê dùng app, thông báo toàn màn hình. -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" xmlns:tools="http://schemas.android.com/tools">
+    <uses-permission android:name="android.permission.WRITE_SECURE_SETTINGS" tools:node="remove" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MEDIA_PROJECTION" tools:node="remove" />
+    <uses-permission android:name="android.permission.PACKAGE_USAGE_STATS" tools:node="remove" />
+    <uses-permission android:name="android.permission.USE_FULL_SCREEN_INTENT" tools:node="remove" />
+    <application>
+        <service android:name=".AIAccessibilityService" tools:node="remove" />
+        <!-- Hai ô này cần chụp màn hình nên không có trong bản công khai; ô Chép lời vẫn giữ. -->
+        <service android:name=".os.ONhoMan" tools:node="remove" />
+        <service android:name=".os.ODichMan" tools:node="remove" />
+        <service android:name=".NotifListener" tools:node="remove" />
+        <service android:name=".OneShotCaptureService" tools:node="remove" />
+    </application>
+</manifest>

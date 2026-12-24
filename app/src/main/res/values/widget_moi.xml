@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="wm_nen">#F7FFFFFF</color>
+    <color name="wm_vien">#14000000</color>
+    <color name="wm_chu">#FF14201D</color>
+    <color name="wm_phu">#FF55635F</color>
+    <color name="wm_nhan">#FF0F766E</color>
+    <color name="wm_tren_nhan">#FFFFFFFF</color>
+    <color name="wm_nut">#140F766E</color>
+    <string name="wm_gio">Giờ, ngày âm và việc sắp tới</string>
+    <string name="wm_viec">Việc cần làm, chạm vòng tròn là xong</string>
+    <string name="wm_lenh">Nói hoặc gõ một câu cho PAOS</string>
+    <string name="wm_gom">Thông báo gom theo người, tin cần xem lên trước</string>
+</resources>

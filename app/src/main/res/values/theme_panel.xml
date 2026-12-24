@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Khung trợ lý nổi: Activity trong suốt, không hiệu ứng chuyển cảnh → Back không bị chớp màn. -->
+    <style name="Theme.PaosPanel" parent="@android:style/Theme.DeviceDefault.NoActionBar">
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowNoTitle">true</item>
+        <!-- @null chỉ trả về hiệu ứng mặc định của hệ thống (có lớp tối khi đóng Activity): dùng style no-op tường minh -->
+        <item name="android:windowAnimationStyle">@style/Animation.PaosPanelNone</item>
+        <item name="android:windowDisablePreview">true</item>
+        <item name="android:backgroundDimEnabled">false</item>
+        <!-- Không giành quyền vẽ thanh trạng thái/điều hướng: giữ nguyên màu biểu tượng của app bên dưới -->
+        <item name="android:windowDrawsSystemBarBackgrounds">false</item>
+    </style>
+
+    <!-- Mọi kiểu chuyển cảnh (mở/đóng Activity, mở/đóng task, đưa ra trước/ra sau) đều không có hiệu ứng -->
+    <style name="Animation.PaosPanelNone" parent="@android:style/Animation">
+        <item name="android:windowEnterAnimation">@anim/panel_none</item>
+        <item name="android:windowExitAnimation">@anim/panel_none</item>
+        <item name="android:windowShowAnimation">@anim/panel_none</item>
+        <item name="android:windowHideAnimation">@anim/panel_none</item>
+        <item name="android:activityOpenEnterAnimation">@anim/panel_none</item>
+        <item name="android:activityOpenExitAnimation">@anim/panel_none</item>
+        <item name="android:activityCloseEnterAnimation">@anim/panel_none</item>
+        <item name="android:activityCloseExitAnimation">@anim/panel_none</item>
+        <item name="android:taskOpenEnterAnimation">@anim/panel_none</item>
+        <item name="android:taskOpenExitAnimation">@anim/panel_none</item>
+        <item name="android:taskCloseEnterAnimation">@anim/panel_none</item>
+        <item name="android:taskCloseExitAnimation">@anim/panel_none</item>
+        <item name="android:taskToFrontEnterAnimation">@anim/panel_none</item>
+        <item name="android:taskToFrontExitAnimation">@anim/panel_none</item>
+        <item name="android:taskToBackEnterAnimation">@anim/panel_none</item>
+        <item name="android:taskToBackExitAnimation">@anim/panel_none</item>
+    </style>
+</resources>

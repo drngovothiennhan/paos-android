@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PAOS</string>
+    <string name="os_widget_desc">PAOS Live: robot đổi biểu cảm, số liệu trực tiếp, danh sách kéo cuộn, hỏi và nhận trả lời ngay</string>
+    <string name="widget_desc">Bản LỚN 4×4: đồng hồ, năng lượng và trạng thái từng AI, thẻ tự lật (tiết khí, kết quả mới, lịch nhắc), việc đang làm, mail, chờ duyệt, MXH và 4 nút nhanh.</string>
+    <string name="widget_desc_medium">Bản VỪA 4×2: đồng hồ, năng lượng, trạng thái AI, thẻ tự lật và 4 nút Nói, Hỏi, Nhớ, Chờ duyệt.</string>
+    <string name="widget_desc_small">Bản NHỎ 2×2: đồng hồ, năng lượng, việc cần sếp và nút Nói, Hỏi, Chờ duyệt.</string>
+    <string name="asset_statements" translatable="false">[{\"relation\": [\"delegate_permission/common.handle_all_urls\"], \"target\": {\"namespace\": \"web\", \"site\": \"https://ai.drtamphuc.com\"}}]</string>
+    <string name="sc_voice_short">Nói lệnh</string>
+    <string name="sc_hop_short">Ghi âm họp</string>
+    <string name="sc_hop_long">Ghi chú và ghi âm họp có chép lời</string>
+    <string name="sc_voice_long">Mở PAOS và bật mic nói lệnh</string>
+    <string name="sc_bubble_short">Bóng Trợ Lý</string>
+    <string name="sc_bubble_long">Mở Trợ lý nhanh, ghi nhớ 00:00 và đọc màn hình</string>
+    <string name="sc_screen_short">Màn hình PC</string>
+    <string name="sc_screen_long">Chụp màn hình máy tính và mô tả</string>
+    <string name="a11y_desc">Cho Đội AI của PAOS đọc chữ trên màn hình, bấm và gõ chữ hộ sếp, CHỈ khi sếp ra lệnh. Nút Gửi, Thanh toán, Xoá… luôn hỏi sếp trước. Không gõ vào ô mật khẩu. Nếu sếp bật Phím tắt nhớ ngay, PAOS nhận phím âm lượng đã chọn và chụp màn hình đúng lúc sếp bấm. Tắt bất cứ lúc nào tại đây.</string>
+    <string name="sc_phone_short">Điện thoại</string>
+    <string name="sc_phone_long">Cho AI điều khiển điện thoại theo lệnh</string>
+</resources>

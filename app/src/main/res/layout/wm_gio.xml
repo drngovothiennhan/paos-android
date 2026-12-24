@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:id="@+id/wm_goc" android:layout_width="match_parent" android:layout_height="match_parent" android:background="@drawable/wm_the" android:orientation="vertical" android:gravity="center_vertical" android:paddingHorizontal="20dp" android:paddingVertical="10dp">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:orientation="horizontal">
+        <TextClock android:id="@+id/wm_dong_ho" android:layout_width="wrap_content" android:layout_height="wrap_content" android:format12Hour="HH:mm" android:format24Hour="HH:mm" android:fontFamily="sans-serif-light" android:includeFontPadding="false" android:maxLines="1" android:textColor="@color/wm_chu" android:textSize="52sp" />
+        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginStart="16dp" android:orientation="vertical">
+            <TextClock android:layout_width="match_parent" android:layout_height="wrap_content" android:format12Hour="EEEE, d/M" android:format24Hour="EEEE, d/M" android:maxLines="1" android:ellipsize="end" android:textColor="@color/wm_chu" android:textSize="16sp" android:textStyle="bold" />
+            <TextView android:id="@+id/wm_am" android:layout_width="match_parent" android:layout_height="wrap_content" android:maxLines="1" android:ellipsize="end" android:textColor="@color/wm_phu" android:textSize="14sp" />
+        </LinearLayout>
+    </LinearLayout>
+    <TextView android:id="@+id/wm_sap_toi" android:layout_width="match_parent" android:layout_height="wrap_content" android:maxLines="1" android:ellipsize="end" android:textColor="@color/wm_nhan" android:textSize="15sp" android:textStyle="bold" android:layout_marginTop="6dp" android:minHeight="28dp" android:gravity="center_vertical" />
+</LinearLayout>

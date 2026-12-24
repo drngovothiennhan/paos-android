@@ -1,0 +1,2397 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<issues format="6" by="lint 9.5.3" type="baseline" client="gradle" dependencies="false" name="AGP (9.5.3)" variant="all" version="9.5.3">
+
+    <issue
+        id="DefaultLocale"
+        message="Implicitly using the default locale is a common source of bugs: Use `toLowerCase(Locale)` instead. For strings meant to be internal use `Locale.ROOT`, otherwise `Locale.getDefault()`."
+        errorLine1="                    String host = uri.getHost() != null ? uri.getHost().toLowerCase() : &quot;&quot;;"
+        errorLine2="                                                                        ~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/drtamphuc/aiteam/MainWebActivity.java"
+            line="328"
+            column="73"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 34 (current min is 24): `android.health.connect.TimeInstantRangeFilter.Builder#build`"
+        errorLine1="        return new TimeInstantRangeFilter.Builder().setStartTime(from).setEndTime(to).build();"
+        errorLine2="                                                                                      ~~~~~">
+        <location
+            file="src/main/java/com/drtamphuc/aiteam/HealthBridge.java"
+            line="94"
+            column="87"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 34 (current min is 24): `android.health.connect.TimeInstantRangeFilter.Builder#setEndTime`"
+        errorLine1="        return new TimeInstantRangeFilter.Builder().setStartTime(from).setEndTime(to).build();"
+        errorLine2="                                                                       ~~~~~~~~~~">
+        <location
+            file="src/main/java/com/drtamphuc/aiteam/HealthBridge.java"
+            line="94"
+            column="72"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 34 (current min is 24): `android.health.connect.TimeInstantRangeFilter.Builder#setStartTime`"
+        errorLine1="        return new TimeInstantRangeFilter.Builder().setStartTime(from).setEndTime(to).build();"
+        errorLine2="                                                    ~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/drtamphuc/aiteam/HealthBridge.java"
+            line="94"
+            column="53"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 34 (current min is 24): `new android.health.connect.TimeInstantRangeFilter.Builder`"
+        errorLine1="        return new TimeInstantRangeFilter.Builder().setStartTime(from).setEndTime(to).build();"
+        errorLine2="               ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/drtamphuc/aiteam/HealthBridge.java"
+            line="94"
+            column="16"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Field requires API level 34 (current min is 24): `android.health.connect.datatypes.StepsRecord#STEPS_COUNT_TOTAL`"
+        errorLine1="                Long v = aggLong(m, range(z.toInstant(), now), StepsRecord.STEPS_COUNT_TOTAL);"
+        errorLine2="                                                               ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/drtamphuc/aiteam/HealthBridge.java"
+            line="106"
+            column="64"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Field requires API level 34 (current min is 24): `android.health.connect.datatypes.SleepSessionRecord#SLEEP_DURATION_TOTAL`"
+        errorLine1="                Long ms = aggLong(m, range(now.minus(Duration.ofHours(30)), now), SleepSessionRecord.SLEEP_DURATION_TOTAL); // tổng thời lượng ngủ, đơn vị mili giây"
+        errorLine2="                                                                                  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/drtamphuc/aiteam/HealthBridge.java"
+            line="110"
+            column="83"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Field requires API level 34 (current min is 24): `android.health.connect.datatypes.HeartRateRecord#BPM_AVG`"
+        errorLine1="                Long avg = aggLong(m, f, HeartRateRecord.BPM_AVG), mn = aggLong(m, f, HeartRateRecord.BPM_MIN), mx = aggLong(m, f, HeartRateRecord.BPM_MAX);"
+        errorLine2="                                         ~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/drtamphuc/aiteam/HealthBridge.java"
+            line="115"
+            column="42"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Field requires API level 34 (current min is 24): `android.health.connect.datatypes.HeartRateRecord#BPM_MAX`"
+        errorLine1="                Long avg = aggLong(m, f, HeartRateRecord.BPM_AVG), mn = aggLong(m, f, HeartRateRecord.BPM_MIN), mx = aggLong(m, f, HeartRateRecord.BPM_MAX);"
+        errorLine2="                                                                                                                                   ~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/drtamphuc/aiteam/HealthBridge.java"
+            line="115"
+            column="132"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Field requires API level 34 (current min is 24): `android.health.connect.datatypes.HeartRateRecord#BPM_MIN`"
+        errorLine1="                Long avg = aggLong(m, f, HeartRateRecord.BPM_AVG), mn = aggLong(m, f, HeartRateRecord.BPM_MIN), mx = aggLong(m, f, HeartRateRecord.BPM_MAX);"
+        errorLine2="                                                                                      ~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/drtamphuc/aiteam/HealthBridge.java"
+            line="115"
+            column="87"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Class requires API level 34 (current min is 24): `android.health.connect.datatypes.BloodPressureRecord`"
+        errorLine1="                BloodPressureRecord r = latest(m, BloodPressureRecord.class, now.minus(Duration.ofDays(7)), now);"
+        errorLine2="                                                  ~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/drtamphuc/aiteam/HealthBridge.java"
+            line="119"
+            column="51"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 34 (current min is 24): `android.health.connect.datatypes.BloodPressureRecord#getDiastolic`"
+        errorLine1="                if (r != null) { out.put(&quot;bpSys&quot;, Math.round(r.getSystolic().getInMillimetersOfMercury())); out.put(&quot;bpDia&quot;, Math.round(r.getDiastolic().getInMillimetersOfMercury())); }"
+        errorLine2="                                                                                                                                          ~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/drtamphuc/aiteam/HealthBridge.java"
+            line="120"
+            column="139"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 34 (current min is 24): `android.health.connect.datatypes.BloodPressureRecord#getSystolic`"
+        errorLine1="                if (r != null) { out.put(&quot;bpSys&quot;, Math.round(r.getSystolic().getInMillimetersOfMercury())); out.put(&quot;bpDia&quot;, Math.round(r.getDiastolic().getInMillimetersOfMercury())); }"
+        errorLine2="                                                               ~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/drtamphuc/aiteam/HealthBridge.java"
+            line="120"
+            column="64"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 34 (current min is 24): `android.health.connect.datatypes.units.Pressure#getInMillimetersOfMercury`"
+        errorLine1="                if (r != null) { out.put(&quot;bpSys&quot;, Math.round(r.getSystolic().getInMillimetersOfMercury())); out.put(&quot;bpDia&quot;, Math.round(r.getDiastolic().getInMillimetersOfMercury())); }"
+        errorLine2="                                                                             ~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/drtamphuc/aiteam/HealthBridge.java"
+            line="120"
+            column="78"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 34 (current min is 24): `android.health.connect.datatypes.units.Pressure#getInMillimetersOfMercury`"
+        errorLine1="                if (r != null) { out.put(&quot;bpSys&quot;, Math.round(r.getSystolic().getInMillimetersOfMercury())); out.put(&quot;bpDia&quot;, Math.round(r.getDiastolic().getInMillimetersOfMercury())); }"
+        errorLine2="                                                                                                                                                         ~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/drtamphuc/aiteam/HealthBridge.java"
+            line="120"
+            column="154"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Class requires API level 34 (current min is 24): `android.health.connect.datatypes.OxygenSaturationRecord`"
+        errorLine1="                OxygenSaturationRecord r = latest(m, OxygenSaturationRecord.class, now.minus(Duration.ofDays(7)), now);"
+        errorLine2="                                                     ~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/drtamphuc/aiteam/HealthBridge.java"
+            line="123"
+            column="54"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 34 (current min is 24): `android.health.connect.datatypes.OxygenSaturationRecord#getPercentage`"
+        errorLine1="                if (r != null) out.put(&quot;spo2&quot;, r.getPercentage().getValue());"
+        errorLine2="                                                 ~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/drtamphuc/aiteam/HealthBridge.java"
+            line="124"
+            column="50"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 34 (current min is 24): `android.health.connect.datatypes.units.Percentage#getValue`"
+        errorLine1="                if (r != null) out.put(&quot;spo2&quot;, r.getPercentage().getValue());"
+        errorLine2="                                                                 ~~~~~~~~">
+        <location
+            file="src/main/java/com/drtamphuc/aiteam/HealthBridge.java"
+            line="124"
+            column="66"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Class requires API level 34 (current min is 24): `android.health.connect.datatypes.WeightRecord`"
+        errorLine1="                WeightRecord r = latest(m, WeightRecord.class, now.minus(Duration.ofDays(30)), now);"
+        errorLine2="                                           ~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/drtamphuc/aiteam/HealthBridge.java"
+            line="127"
+            column="44"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 34 (current min is 24): `android.health.connect.datatypes.WeightRecord#getWeight`"
+        errorLine1="                if (r != null) out.put(&quot;weightKg&quot;, r.getWeight().getInGrams() / 1000.0);"
+        errorLine2="                                                     ~~~~~~~~~">
+        <location
+            file="src/main/java/com/drtamphuc/aiteam/HealthBridge.java"
+            line="128"
+            column="54"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 34 (current min is 24): `android.health.connect.datatypes.units.Mass#getInGrams`"
+        errorLine1="                if (r != null) out.put(&quot;weightKg&quot;, r.getWeight().getInGrams() / 1000.0);"
+        errorLine2="                                                                 ~~~~~~~~~~">
+        <location
+            file="src/main/java/com/drtamphuc/aiteam/HealthBridge.java"
+            line="128"
+            column="66"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 34 (current min is 24): `android.health.connect.AggregateRecordsRequest.Builder#addAggregationType`"
+        errorLine1="        AggregateRecordsRequest&lt;Long> req = new AggregateRecordsRequest.Builder&lt;Long>(f).addAggregationType(type).build();"
+        errorLine2="                                                                                         ~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/drtamphuc/aiteam/HealthBridge.java"
+            line="139"
+            column="90"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 34 (current min is 24): `android.health.connect.AggregateRecordsRequest.Builder#build`"
+        errorLine1="        AggregateRecordsRequest&lt;Long> req = new AggregateRecordsRequest.Builder&lt;Long>(f).addAggregationType(type).build();"
+        errorLine2="                                                                                                                  ~~~~~">
+        <location
+            file="src/main/java/com/drtamphuc/aiteam/HealthBridge.java"
+            line="139"
+            column="115"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 34 (current min is 24): `new android.health.connect.AggregateRecordsRequest.Builder`"
+        errorLine1="        AggregateRecordsRequest&lt;Long> req = new AggregateRecordsRequest.Builder&lt;Long>(f).addAggregationType(type).build();"
+        errorLine2="                                            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/drtamphuc/aiteam/HealthBridge.java"
+            line="139"
+            column="45"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Implicit cast from `TimeInstantRangeFilter` to `TimeRangeFilter` requires API level 34 (current min is 24)"
+        errorLine1="        AggregateRecordsRequest&lt;Long> req = new AggregateRecordsRequest.Builder&lt;Long>(f).addAggregationType(type).build();"
+        errorLine2="                                                                                      ~">
+        <location
+            file="src/main/java/com/drtamphuc/aiteam/HealthBridge.java"
+            line="139"
+            column="87"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 34 (current min is 24): `android.health.connect.HealthConnectManager#aggregate`"
+        errorLine1="        m.aggregate(req, DIRECT, new OutcomeReceiver&lt;AggregateRecordsResponse&lt;Long>, HealthConnectException>() {"
+        errorLine2="          ~~~~~~~~~">
+        <location
+            file="src/main/java/com/drtamphuc/aiteam/HealthBridge.java"
+            line="140"
+            column="11"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Class requires API level 31 (current min is 24): `android.os.OutcomeReceiver`"
+        errorLine1="        m.aggregate(req, DIRECT, new OutcomeReceiver&lt;AggregateRecordsResponse&lt;Long>, HealthConnectException>() {"
+        errorLine2="                                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/drtamphuc/aiteam/HealthBridge.java"
+            line="140"
+            column="38"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 34 (current min is 24): `android.health.connect.AggregateRecordsResponse#get`"
+        errorLine1="            @Override public void onResult(AggregateRecordsResponse&lt;Long> r) { ref.set(r.get(type)); l.countDown(); }"
+        errorLine2="                                                                                         ~~~">
+        <location
+            file="src/main/java/com/drtamphuc/aiteam/HealthBridge.java"
+            line="141"
+            column="90"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 34 (current min is 24): `android.health.connect.AggregateRecordsRequest.Builder#addAggregationType`"
+        errorLine1="        AggregateRecordsRequest&lt;Duration> req = new AggregateRecordsRequest.Builder&lt;Duration>(f).addAggregationType(type).build();"
+        errorLine2="                                                                                                 ~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/drtamphuc/aiteam/HealthBridge.java"
+            line="150"
+            column="98"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 34 (current min is 24): `android.health.connect.AggregateRecordsRequest.Builder#build`"
+        errorLine1="        AggregateRecordsRequest&lt;Duration> req = new AggregateRecordsRequest.Builder&lt;Duration>(f).addAggregationType(type).build();"
+        errorLine2="                                                                                                                          ~~~~~">
+        <location
+            file="src/main/java/com/drtamphuc/aiteam/HealthBridge.java"
+            line="150"
+            column="123"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 34 (current min is 24): `new android.health.connect.AggregateRecordsRequest.Builder`"
+        errorLine1="        AggregateRecordsRequest&lt;Duration> req = new AggregateRecordsRequest.Builder&lt;Duration>(f).addAggregationType(type).build();"
+        errorLine2="                                                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/drtamphuc/aiteam/HealthBridge.java"
+            line="150"
+            column="49"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Implicit cast from `TimeInstantRangeFilter` to `TimeRangeFilter` requires API level 34 (current min is 24)"
+        errorLine1="        AggregateRecordsRequest&lt;Duration> req = new AggregateRecordsRequest.Builder&lt;Duration>(f).addAggregationType(type).build();"
+        errorLine2="                                                                                              ~">
+        <location
+            file="src/main/java/com/drtamphuc/aiteam/HealthBridge.java"
+            line="150"
+            column="95"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 34 (current min is 24): `android.health.connect.HealthConnectManager#aggregate`"
+        errorLine1="        m.aggregate(req, DIRECT, new OutcomeReceiver&lt;AggregateRecordsResponse&lt;Duration>, HealthConnectException>() {"
+        errorLine2="          ~~~~~~~~~">
+        <location
+            file="src/main/java/com/drtamphuc/aiteam/HealthBridge.java"
+            line="151"
+            column="11"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Class requires API level 31 (current min is 24): `android.os.OutcomeReceiver`"
+        errorLine1="        m.aggregate(req, DIRECT, new OutcomeReceiver&lt;AggregateRecordsResponse&lt;Duration>, HealthConnectException>() {"
+        errorLine2="                                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/drtamphuc/aiteam/HealthBridge.java"
+            line="151"
+            column="38"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 34 (current min is 24): `android.health.connect.AggregateRecordsResponse#get`"
+        errorLine1="            @Override public void onResult(AggregateRecordsResponse&lt;Duration> r) { ref.set(r.get(type)); l.countDown(); }"
+        errorLine2="                                                                                             ~~~">
+        <location
+            file="src/main/java/com/drtamphuc/aiteam/HealthBridge.java"
+            line="152"
+            column="94"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 34 (current min is 24): `new android.health.connect.ReadRecordsRequestUsingFilters.Builder`"
+        errorLine1="        ReadRecordsRequestUsingFilters&lt;R> req = new ReadRecordsRequestUsingFilters.Builder&lt;>(cls)"
+        errorLine2="                                                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/drtamphuc/aiteam/HealthBridge.java"
+            line="161"
+            column="49"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 34 (current min is 24): `android.health.connect.ReadRecordsRequestUsingFilters.Builder#build`"
+        errorLine1="                .setTimeRangeFilter(range(from, to)).setAscending(false).setPageSize(1).build();"
+        errorLine2="                                                                                        ~~~~~">
+        <location
+            file="src/main/java/com/drtamphuc/aiteam/HealthBridge.java"
+            line="162"
+            column="89"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 34 (current min is 24): `android.health.connect.ReadRecordsRequestUsingFilters.Builder#setAscending`"
+        errorLine1="                .setTimeRangeFilter(range(from, to)).setAscending(false).setPageSize(1).build();"
+        errorLine2="                                                     ~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/drtamphuc/aiteam/HealthBridge.java"
+            line="162"
+            column="54"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 34 (current min is 24): `android.health.connect.ReadRecordsRequestUsingFilters.Builder#setPageSize`"
+        errorLine1="                .setTimeRangeFilter(range(from, to)).setAscending(false).setPageSize(1).build();"
+        errorLine2="                                                                         ~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/drtamphuc/aiteam/HealthBridge.java"
+            line="162"
+            column="74"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 34 (current min is 24): `android.health.connect.ReadRecordsRequestUsingFilters.Builder#setTimeRangeFilter`"
+        errorLine1="                .setTimeRangeFilter(range(from, to)).setAscending(false).setPageSize(1).build();"
+        errorLine2="                 ~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/drtamphuc/aiteam/HealthBridge.java"
+            line="162"
+            column="18"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Implicit cast from `TimeInstantRangeFilter` to `TimeRangeFilter` requires API level 34 (current min is 24)"
+        errorLine1="                .setTimeRangeFilter(range(from, to)).setAscending(false).setPageSize(1).build();"
+        errorLine2="                                    ~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/drtamphuc/aiteam/HealthBridge.java"
+            line="162"
+            column="37"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 34 (current min is 24): `android.health.connect.HealthConnectManager#readRecords`"
+        errorLine1="        m.readRecords(req, DIRECT, new OutcomeReceiver&lt;ReadRecordsResponse&lt;R>, HealthConnectException>() {"
+        errorLine2="          ~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/drtamphuc/aiteam/HealthBridge.java"
+            line="163"
+            column="11"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Class requires API level 31 (current min is 24): `android.os.OutcomeReceiver`"
+        errorLine1="        m.readRecords(req, DIRECT, new OutcomeReceiver&lt;ReadRecordsResponse&lt;R>, HealthConnectException>() {"
+        errorLine2="                                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/drtamphuc/aiteam/HealthBridge.java"
+            line="163"
+            column="40"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Implicit cast from `ReadRecordsRequestUsingFilters` to `ReadRecordsRequest` requires API level 34 (current min is 24)"
+        errorLine1="        m.readRecords(req, DIRECT, new OutcomeReceiver&lt;ReadRecordsResponse&lt;R>, HealthConnectException>() {"
+        errorLine2="                      ~~~">
+        <location
+            file="src/main/java/com/drtamphuc/aiteam/HealthBridge.java"
+            line="163"
+            column="23"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 34 (current min is 24): `android.health.connect.ReadRecordsResponse#getRecords`"
+        errorLine1="                List&lt;R> list = r.getRecords();"
+        errorLine2="                                 ~~~~~~~~~~">
+        <location
+            file="src/main/java/com/drtamphuc/aiteam/HealthBridge.java"
+            line="165"
+            column="34"/>
+    </issue>
+
+    <issue
+        id="OldTargetApi"
+        message="Not targeting the latest versions of Android; compatibility modes apply. Consider testing and updating this version. Consult the `android.os.Build.VERSION_CODES` javadoc for details."
+        errorLine1="        targetSdk 35"
+        errorLine2="        ~~~~~~~~~~~~">
+        <location
+            file="build.gradle"
+            line="14"
+            column="9"/>
+    </issue>
+
+
+    <issue
+        id="UnusedAttribute"
+        message="Attribute `canTakeScreenshot` is only used in API level 30 and higher (current min is 24)"
+        errorLine1="    android:canTakeScreenshot=&quot;true&quot;"
+        errorLine2="    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/xml/accessibility_config.xml"
+            line="9"
+            column="5"/>
+    </issue>
+
+    <issue
+        id="UnusedAttribute"
+        message="Attribute `maxResizeWidth` is only used in API level 31 and higher (current min is 24)"
+        errorLine1="    android:maxResizeWidth=&quot;560dp&quot;"
+        errorLine2="    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/xml/aiteam_widget_info.xml"
+            line="7"
+            column="5"/>
+    </issue>
+
+    <issue
+        id="UnusedAttribute"
+        message="Attribute `maxResizeHeight` is only used in API level 31 and higher (current min is 24)"
+        errorLine1="    android:maxResizeHeight=&quot;560dp&quot;"
+        errorLine2="    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/xml/aiteam_widget_info.xml"
+            line="8"
+            column="5"/>
+    </issue>
+
+    <issue
+        id="UnusedAttribute"
+        message="Attribute `targetCellWidth` is only used in API level 31 and higher (current min is 24)"
+        errorLine1="    android:targetCellWidth=&quot;4&quot;"
+        errorLine2="    ~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/xml/aiteam_widget_info.xml"
+            line="9"
+            column="5"/>
+    </issue>
+
+    <issue
+        id="UnusedAttribute"
+        message="Attribute `targetCellHeight` is only used in API level 31 and higher (current min is 24)"
+        errorLine1="    android:targetCellHeight=&quot;4&quot;"
+        errorLine2="    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/xml/aiteam_widget_info.xml"
+            line="10"
+            column="5"/>
+    </issue>
+
+    <issue
+        id="UnusedAttribute"
+        message="Attribute `previewLayout` is only used in API level 31 and higher (current min is 24)"
+        errorLine1="    android:previewLayout=&quot;@layout/widget_aiteam&quot;"
+        errorLine2="    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/xml/aiteam_widget_info.xml"
+            line="13"
+            column="5"/>
+    </issue>
+
+    <issue
+        id="UnusedAttribute"
+        message="Attribute `maxResizeWidth` is only used in API level 31 and higher (current min is 24)"
+        errorLine1="    android:maxResizeWidth=&quot;560dp&quot;"
+        errorLine2="    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/xml/aiteam_widget_medium_info.xml"
+            line="7"
+            column="5"/>
+    </issue>
+
+    <issue
+        id="UnusedAttribute"
+        message="Attribute `maxResizeHeight` is only used in API level 31 and higher (current min is 24)"
+        errorLine1="    android:maxResizeHeight=&quot;200dp&quot;"
+        errorLine2="    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/xml/aiteam_widget_medium_info.xml"
+            line="8"
+            column="5"/>
+    </issue>
+
+    <issue
+        id="UnusedAttribute"
+        message="Attribute `targetCellWidth` is only used in API level 31 and higher (current min is 24)"
+        errorLine1="    android:targetCellWidth=&quot;4&quot;"
+        errorLine2="    ~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/xml/aiteam_widget_medium_info.xml"
+            line="9"
+            column="5"/>
+    </issue>
+
+    <issue
+        id="UnusedAttribute"
+        message="Attribute `targetCellHeight` is only used in API level 31 and higher (current min is 24)"
+        errorLine1="    android:targetCellHeight=&quot;2&quot;"
+        errorLine2="    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/xml/aiteam_widget_medium_info.xml"
+            line="10"
+            column="5"/>
+    </issue>
+
+    <issue
+        id="UnusedAttribute"
+        message="Attribute `previewLayout` is only used in API level 31 and higher (current min is 24)"
+        errorLine1="    android:previewLayout=&quot;@layout/widget_aiteam_medium&quot;"
+        errorLine2="    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/xml/aiteam_widget_medium_info.xml"
+            line="13"
+            column="5"/>
+    </issue>
+
+    <issue
+        id="UnusedAttribute"
+        message="Attribute `maxResizeWidth` is only used in API level 31 and higher (current min is 24)"
+        errorLine1="    android:maxResizeWidth=&quot;250dp&quot;"
+        errorLine2="    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/xml/aiteam_widget_small_info.xml"
+            line="7"
+            column="5"/>
+    </issue>
+
+    <issue
+        id="UnusedAttribute"
+        message="Attribute `maxResizeHeight` is only used in API level 31 and higher (current min is 24)"
+        errorLine1="    android:maxResizeHeight=&quot;250dp&quot;"
+        errorLine2="    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/xml/aiteam_widget_small_info.xml"
+            line="8"
+            column="5"/>
+    </issue>
+
+    <issue
+        id="UnusedAttribute"
+        message="Attribute `targetCellWidth` is only used in API level 31 and higher (current min is 24)"
+        errorLine1="    android:targetCellWidth=&quot;2&quot;"
+        errorLine2="    ~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/xml/aiteam_widget_small_info.xml"
+            line="9"
+            column="5"/>
+    </issue>
+
+    <issue
+        id="UnusedAttribute"
+        message="Attribute `targetCellHeight` is only used in API level 31 and higher (current min is 24)"
+        errorLine1="    android:targetCellHeight=&quot;2&quot;"
+        errorLine2="    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/xml/aiteam_widget_small_info.xml"
+            line="10"
+            column="5"/>
+    </issue>
+
+    <issue
+        id="UnusedAttribute"
+        message="Attribute `previewLayout` is only used in API level 31 and higher (current min is 24)"
+        errorLine1="    android:previewLayout=&quot;@layout/widget_aiteam_small&quot;"
+        errorLine2="    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/xml/aiteam_widget_small_info.xml"
+            line="13"
+            column="5"/>
+    </issue>
+
+    <issue
+        id="UnusedAttribute"
+        message="Attribute `targetCellWidth` is only used in API level 31 and higher (current min is 24)"
+        errorLine1="    android:targetCellWidth=&quot;4&quot;"
+        errorLine2="    ~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/xml/os_widget_info.xml"
+            line="5"
+            column="5"/>
+    </issue>
+
+    <issue
+        id="UnusedAttribute"
+        message="Attribute `targetCellHeight` is only used in API level 31 and higher (current min is 24)"
+        errorLine1="    android:targetCellHeight=&quot;2&quot;"
+        errorLine2="    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/xml/os_widget_info.xml"
+            line="6"
+            column="5"/>
+    </issue>
+
+    <issue
+        id="UnusedAttribute"
+        message="Attribute `shortcutId` is only used in API level 25 and higher (current min is 24)"
+        errorLine1="        android:shortcutId=&quot;voice_cmd&quot;"
+        errorLine2="        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/xml/shortcuts.xml"
+            line="4"
+            column="9"/>
+    </issue>
+
+    <issue
+        id="UnusedAttribute"
+        message="Attribute `shortcutShortLabel` is only used in API level 25 and higher (current min is 24)"
+        errorLine1="        android:shortcutShortLabel=&quot;@string/sc_voice_short&quot;"
+        errorLine2="        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/xml/shortcuts.xml"
+            line="7"
+            column="9"/>
+    </issue>
+
+    <issue
+        id="UnusedAttribute"
+        message="Attribute `shortcutLongLabel` is only used in API level 25 and higher (current min is 24)"
+        errorLine1="        android:shortcutLongLabel=&quot;@string/sc_voice_long&quot;>"
+        errorLine2="        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/xml/shortcuts.xml"
+            line="8"
+            column="9"/>
+    </issue>
+
+    <issue
+        id="UnusedAttribute"
+        message="Attribute `shortcutId` is only used in API level 25 and higher (current min is 24)"
+        errorLine1="        android:shortcutId=&quot;ghi_am_hop&quot;"
+        errorLine2="        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/xml/shortcuts.xml"
+            line="16"
+            column="9"/>
+    </issue>
+
+    <issue
+        id="UnusedAttribute"
+        message="Attribute `shortcutShortLabel` is only used in API level 25 and higher (current min is 24)"
+        errorLine1="        android:shortcutShortLabel=&quot;@string/sc_hop_short&quot;"
+        errorLine2="        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/xml/shortcuts.xml"
+            line="19"
+            column="9"/>
+    </issue>
+
+    <issue
+        id="UnusedAttribute"
+        message="Attribute `shortcutLongLabel` is only used in API level 25 and higher (current min is 24)"
+        errorLine1="        android:shortcutLongLabel=&quot;@string/sc_hop_long&quot;>"
+        errorLine2="        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/xml/shortcuts.xml"
+            line="20"
+            column="9"/>
+    </issue>
+
+    <issue
+        id="UnusedAttribute"
+        message="Attribute `shortcutId` is only used in API level 25 and higher (current min is 24)"
+        errorLine1="        android:shortcutId=&quot;floating_assist&quot;"
+        errorLine2="        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/xml/shortcuts.xml"
+            line="28"
+            column="9"/>
+    </issue>
+
+    <issue
+        id="UnusedAttribute"
+        message="Attribute `shortcutShortLabel` is only used in API level 25 and higher (current min is 24)"
+        errorLine1="        android:shortcutShortLabel=&quot;@string/sc_bubble_short&quot;"
+        errorLine2="        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/xml/shortcuts.xml"
+            line="31"
+            column="9"/>
+    </issue>
+
+    <issue
+        id="UnusedAttribute"
+        message="Attribute `shortcutLongLabel` is only used in API level 25 and higher (current min is 24)"
+        errorLine1="        android:shortcutLongLabel=&quot;@string/sc_bubble_long&quot;>"
+        errorLine2="        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/xml/shortcuts.xml"
+            line="32"
+            column="9"/>
+    </issue>
+
+    <issue
+        id="UnusedAttribute"
+        message="Attribute `shortcutId` is only used in API level 25 and higher (current min is 24)"
+        errorLine1="        android:shortcutId=&quot;pc_screen&quot;"
+        errorLine2="        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/xml/shortcuts.xml"
+            line="39"
+            column="9"/>
+    </issue>
+
+    <issue
+        id="UnusedAttribute"
+        message="Attribute `shortcutShortLabel` is only used in API level 25 and higher (current min is 24)"
+        errorLine1="        android:shortcutShortLabel=&quot;@string/sc_screen_short&quot;"
+        errorLine2="        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/xml/shortcuts.xml"
+            line="42"
+            column="9"/>
+    </issue>
+
+    <issue
+        id="UnusedAttribute"
+        message="Attribute `shortcutLongLabel` is only used in API level 25 and higher (current min is 24)"
+        errorLine1="        android:shortcutLongLabel=&quot;@string/sc_screen_long&quot;>"
+        errorLine2="        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/xml/shortcuts.xml"
+            line="43"
+            column="9"/>
+    </issue>
+
+    <issue
+        id="UnusedAttribute"
+        message="Attribute `shortcutId` is only used in API level 25 and higher (current min is 24)"
+        errorLine1="        android:shortcutId=&quot;phone_agent&quot;"
+        errorLine2="        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/xml/shortcuts.xml"
+            line="51"
+            column="9"/>
+    </issue>
+
+    <issue
+        id="UnusedAttribute"
+        message="Attribute `shortcutShortLabel` is only used in API level 25 and higher (current min is 24)"
+        errorLine1="        android:shortcutShortLabel=&quot;@string/sc_phone_short&quot;"
+        errorLine2="        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/xml/shortcuts.xml"
+            line="54"
+            column="9"/>
+    </issue>
+
+    <issue
+        id="UnusedAttribute"
+        message="Attribute `shortcutLongLabel` is only used in API level 25 and higher (current min is 24)"
+        errorLine1="        android:shortcutLongLabel=&quot;@string/sc_phone_long&quot;>"
+        errorLine2="        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/xml/shortcuts.xml"
+            line="55"
+            column="9"/>
+    </issue>
+
+    <issue
+        id="BatteryLife"
+        message="Use of `REQUEST_IGNORE_BATTERY_OPTIMIZATIONS` violates the Play Store Content Policy regarding acceptable use cases, as described in https://developer.android.com/training/monitoring-device-state/doze-standby.html"
+        errorLine1="                startActivity(new Intent(Settings.ACTION_REQUEST_IGNORE_BATTERY_OPTIMIZATIONS, Uri.parse(&quot;package:&quot; + getPackageName())));"
+        errorLine2="                                                  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/drtamphuc/aiteam/PhoneSetupActivity.java"
+            line="99"
+            column="51"/>
+    </issue>
+
+    <issue
+        id="RedundantLabel"
+        message="Redundant label can be removed"
+        errorLine1="            android:label=&quot;@string/app_name&quot;"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/AndroidManifest.xml"
+            line="78"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="RedundantLabel"
+        message="Redundant label can be removed"
+        errorLine1="            android:label=&quot;@string/app_name&quot;"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/AndroidManifest.xml"
+            line="95"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="RedundantLabel"
+        message="Redundant label can be removed"
+        errorLine1="            android:label=&quot;@string/app_name&quot;"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/AndroidManifest.xml"
+            line="126"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="SelectedPhotoAccess"
+        message="Your app is currently not handling Selected Photos Access introduced in Android 14+"
+        errorLine1="    &lt;uses-permission android:name=&quot;android.permission.READ_MEDIA_IMAGES&quot; />"
+        errorLine2="                                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/AndroidManifest.xml"
+            line="19"
+            column="36"/>
+    </issue>
+
+    <issue
+        id="GradleDependency"
+        message="A newer version of `compileSdk` than 36 is available: 37"
+        errorLine1="    compileSdk 36"
+        errorLine2="    ~~~~~~~~~~~~~">
+        <location
+            file="build.gradle"
+            line="9"
+            column="5"/>
+    </issue>
+
+    <issue
+        id="GradleDependency"
+        message="A newer version of com.google.androidbrowserhelper:androidbrowserhelper than 2.5.0 is available: 2.8.0"
+        errorLine1="    implementation &apos;com.google.androidbrowserhelper:androidbrowserhelper:2.5.0&apos;"
+        errorLine2="                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="build.gradle"
+            line="74"
+            column="20"/>
+    </issue>
+
+    <issue
+        id="GradleDependency"
+        message="A newer version of androidx.compose:compose-bom than 2024.06.00 is available: 2026.12.00"
+        errorLine1="    def composeBom = platform(&apos;androidx.compose:compose-bom:2024.06.00&apos;)"
+        errorLine2="                              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="build.gradle"
+            line="77"
+            column="31"/>
+    </issue>
+
+    <issue
+        id="GradleDependency"
+        message="A newer version of androidx.compose:compose-bom than 2024.06.00 is available: 2026.12.00"
+        errorLine1="    def composeBom = platform(&apos;androidx.compose:compose-bom:2024.06.00&apos;)"
+        errorLine2="                              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="build.gradle"
+            line="77"
+            column="31"/>
+    </issue>
+
+    <issue
+        id="GradleDependency"
+        message="A newer version of androidx.activity:activity-compose than 1.9.0 is available: 1.13.0"
+        errorLine1="    implementation &apos;androidx.activity:activity-compose:1.9.0&apos;"
+        errorLine2="                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="build.gradle"
+            line="82"
+            column="20"/>
+    </issue>
+
+    <issue
+        id="GradleDependency"
+        message="A newer version of androidx.lifecycle:lifecycle-runtime-compose than 2.8.2 is available: 2.11.1"
+        errorLine1="    implementation &apos;androidx.lifecycle:lifecycle-runtime-compose:2.8.2&apos;"
+        errorLine2="                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="build.gradle"
+            line="83"
+            column="20"/>
+    </issue>
+
+    <issue
+        id="GradleDependency"
+        message="A newer version of androidx.room:room-runtime than 2.7.2 is available: 2.8.5"
+        errorLine1="    implementation &apos;androidx.room:room-runtime:2.7.2&apos;"
+        errorLine2="                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="build.gradle"
+            line="84"
+            column="20"/>
+    </issue>
+
+    <issue
+        id="GradleDependency"
+        message="A newer version of androidx.room:room-ktx than 2.7.2 is available: 2.8.5"
+        errorLine1="    implementation &apos;androidx.room:room-ktx:2.7.2&apos;"
+        errorLine2="                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="build.gradle"
+            line="85"
+            column="20"/>
+    </issue>
+
+    <issue
+        id="GradleDependency"
+        message="A newer version of androidx.room:room-compiler than 2.7.2 is available: 2.8.5"
+        errorLine1="    ksp &apos;androidx.room:room-compiler:2.7.2&apos;"
+        errorLine2="        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="build.gradle"
+            line="86"
+            column="9"/>
+    </issue>
+
+    <issue
+        id="GradleDependency"
+        message="A newer version of androidx.work:work-runtime-ktx than 2.9.0 is available: 2.12.0"
+        errorLine1="    implementation &apos;androidx.work:work-runtime-ktx:2.9.0&apos;"
+        errorLine2="                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="build.gradle"
+            line="87"
+            column="20"/>
+    </issue>
+
+    <issue
+        id="NewerVersionAvailable"
+        message="A newer version of org.json:json than 20240303 is available: 20260814"
+        errorLine1="    testImplementation &apos;org.json:json:20240303&apos;"
+        errorLine2="                       ~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="build.gradle"
+            line="90"
+            column="24"/>
+    </issue>
+
+    <issue
+        id="NewerVersionAvailable"
+        message="A newer version of org.robolectric:robolectric than 4.13 is available: 4.18.1"
+        errorLine1="    testImplementation &apos;org.robolectric:robolectric:4.13&apos;"
+        errorLine2="                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="build.gradle"
+            line="95"
+            column="24"/>
+    </issue>
+
+    <issue
+        id="NewerVersionAvailable"
+        message="A newer version of io.github.takahirom.roborazzi:roborazzi than 1.26.0 is available: 1.81.0"
+        errorLine1="    testImplementation &apos;io.github.takahirom.roborazzi:roborazzi:1.26.0&apos;"
+        errorLine2="                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="build.gradle"
+            line="96"
+            column="24"/>
+    </issue>
+
+    <issue
+        id="NewerVersionAvailable"
+        message="A newer version of io.github.takahirom.roborazzi:roborazzi-compose than 1.26.0 is available: 1.81.0"
+        errorLine1="    testImplementation &apos;io.github.takahirom.roborazzi:roborazzi-compose:1.26.0&apos;"
+        errorLine2="                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="build.gradle"
+            line="97"
+            column="24"/>
+    </issue>
+
+
+    <issue
+        id="ChromeOsAbiSupport"
+        message="Missing x86_64 ABI support for ChromeOS"
+        errorLine1="        ndk { abiFilters &apos;arm64-v8a&apos; }"
+        errorLine2="                         ~~~~~~~~~~~">
+        <location
+            file="build.gradle"
+            line="18"
+            column="26"/>
+    </issue>
+
+    <issue
+        id="SetJavaScriptEnabled"
+        message="Using `setJavaScriptEnabled` can introduce XSS vulnerabilities into your application, review carefully"
+        errorLine1="        ws.setJavaScriptEnabled(true);"
+        errorLine2="        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/drtamphuc/aiteam/MainWebActivity.java"
+            line="285"
+            column="9"/>
+    </issue>
+
+    <issue
+        id="UnsafeProtectedBroadcastReceiver"
+        message="This broadcast receiver declares an intent-filter for a protected broadcast action string, which can only be sent by the system, not third-party applications. However, the receiver&apos;s `onReceive` method does not appear to call `getAction` to ensure that the received Intent&apos;s action string matches the expected value, potentially making it possible for another actor to send a spoofed intent with no action string or a different action string and cause undesired behavior."
+        errorLine1="        public void onReceive(Context ctx, Intent i) {"
+        errorLine2="                    ~~~~~~~~~">
+        <location
+            file="src/main/java/com/drtamphuc/aiteam/PhoneAgentService.java"
+            line="603"
+            column="21"/>
+    </issue>
+
+    <issue
+        id="ObsoleteSdkInt"
+        message="Unnecessary; `SDK_INT` is never &lt; 24"
+        errorLine1="        if (Build.VERSION.SDK_INT &lt; Build.VERSION_CODES.N) return false;"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/drtamphuc/aiteam/AIAccessibilityService.java"
+            line="179"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="ObsoleteSdkInt"
+        message="Unnecessary; `SDK_INT` is never &lt; 24"
+        errorLine1="        if (Build.VERSION.SDK_INT &lt; Build.VERSION_CODES.N) return false;"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/drtamphuc/aiteam/AIAccessibilityService.java"
+            line="204"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="ObsoleteSdkInt"
+        message="Unnecessary; `SDK_INT` is never &lt; 24"
+        errorLine1="        if (Build.VERSION.SDK_INT &lt; Build.VERSION_CODES.N) return false;"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/drtamphuc/aiteam/AIAccessibilityService.java"
+            line="248"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="ObsoleteSdkInt"
+        message="Unnecessary; `SDK_INT` is always >= 24"
+        errorLine1="        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.M &amp;&amp; !Settings.canDrawOverlays(this)) {"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/drtamphuc/aiteam/FloatingBubbleService.java"
+            line="128"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="ObsoleteSdkInt"
+        message="Unnecessary; `SDK_INT` is always >= 24"
+        errorLine1="        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.LOLLIPOP) {"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/drtamphuc/aiteam/FloatingBubbleService.java"
+            line="204"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="ObsoleteSdkInt"
+        message="Unnecessary; `SDK_INT` is always >= 24"
+        errorLine1="        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.LOLLIPOP) notifPill.setElevation(dp(8));"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/drtamphuc/aiteam/FloatingBubbleService.java"
+            line="361"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="ObsoleteSdkInt"
+        message="Unnecessary; `SDK_INT` is always >= 24"
+        errorLine1="        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.LOLLIPOP) card.setElevation(dp(14));"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/drtamphuc/aiteam/FloatingBubbleService.java"
+            line="433"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="ObsoleteSdkInt"
+        message="Unnecessary; `SDK_INT` is always >= 24"
+        errorLine1="        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.LOLLIPOP) {"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/drtamphuc/aiteam/MainWebActivity.java"
+            line="88"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="ObsoleteSdkInt"
+        message="Unnecessary; `SDK_INT` is always >= 24"
+        errorLine1="        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.LOLLIPOP) {"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/drtamphuc/aiteam/MainWebActivity.java"
+            line="304"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="ObsoleteSdkInt"
+        message="Unnecessary; `SDK_INT` is always >= 24"
+        errorLine1="                if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.M &amp;&amp; checkSelfPermission(Manifest.permission.ACCESS_FINE_LOCATION) != PackageManager.PERMISSION_GRANTED) {"
+        errorLine2="                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/drtamphuc/aiteam/MainWebActivity.java"
+            line="397"
+            column="21"/>
+    </issue>
+
+    <issue
+        id="ObsoleteSdkInt"
+        message="Unnecessary; `SDK_INT` is never &lt; 24"
+        errorLine1="                if (Build.VERSION.SDK_INT &lt; Build.VERSION_CODES.LOLLIPOP) return;"
+        errorLine2="                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/drtamphuc/aiteam/MainWebActivity.java"
+            line="411"
+            column="21"/>
+    </issue>
+
+    <issue
+        id="ObsoleteSdkInt"
+        message="Unnecessary; `SDK_INT` is always >= 24"
+        errorLine1="                if (wantsAudio &amp;&amp; Build.VERSION.SDK_INT >= Build.VERSION_CODES.M &amp;&amp;"
+        errorLine2="                                  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/drtamphuc/aiteam/MainWebActivity.java"
+            line="416"
+            column="35"/>
+    </issue>
+
+    <issue
+        id="ObsoleteSdkInt"
+        message="Unnecessary; `SDK_INT` is always >= 24"
+        errorLine1="        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.M &amp;&amp; !Settings.canDrawOverlays(this)) {"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/drtamphuc/aiteam/MainWebActivity.java"
+            line="474"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="ObsoleteSdkInt"
+        message="Unnecessary; `SDK_INT` is never &lt; 24"
+        errorLine1="            if (Build.VERSION.SDK_INT &lt; Build.VERSION_CODES.M || Settings.canDrawOverlays(this)) {"
+        errorLine2="                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/drtamphuc/aiteam/MainWebActivity.java"
+            line="884"
+            column="17"/>
+    </issue>
+
+    <issue
+        id="ObsoleteSdkInt"
+        message="Unnecessary; `SDK_INT` is always >= 24"
+        errorLine1="        int flags = PendingIntent.FLAG_UPDATE_CURRENT | (Build.VERSION.SDK_INT >= 23 ? PendingIntent.FLAG_IMMUTABLE : 0);"
+        errorLine2="                                                         ~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/drtamphuc/aiteam/NotifyPollService.java"
+            line="162"
+            column="58"/>
+    </issue>
+
+    <issue
+        id="ObsoleteSdkInt"
+        message="Unnecessary; `SDK_INT` is always >= 24"
+        errorLine1="        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.M) {"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/drtamphuc/aiteam/PhoneAgentService.java"
+            line="135"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="ObsoleteSdkInt"
+        message="Unnecessary; `SDK_INT` is always >= 24"
+        errorLine1="        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.M) return checkSelfPermission(Manifest.permission.READ_EXTERNAL_STORAGE) == PackageManager.PERMISSION_GRANTED;"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/drtamphuc/aiteam/PhoneAgentService.java"
+            line="510"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="ObsoleteSdkInt"
+        message="Unnecessary; `SDK_INT` is always >= 24"
+        errorLine1="        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.M) {"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/drtamphuc/aiteam/PhoneAgentService.java"
+            line="573"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="ObsoleteSdkInt"
+        message="Unnecessary; `Build.VERSION.SDK_INT >= 23` is always true here (`SDK_INT` ≥ 24 and &lt; 33)"
+        errorLine1="            else if (Build.VERSION.SDK_INT >= 23) requestPermissions(new String[]{Manifest.permission.READ_EXTERNAL_STORAGE}, 12);"
+        errorLine2="                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/drtamphuc/aiteam/PhoneSetupActivity.java"
+            line="91"
+            column="22"/>
+    </issue>
+
+    <issue
+        id="ObsoleteSdkInt"
+        message="Unnecessary; `SDK_INT` is always >= 24"
+        errorLine1="            if (Build.VERSION.SDK_INT >= 23) startActivity(new Intent(Settings.ACTION_MANAGE_OVERLAY_PERMISSION, Uri.parse(&quot;package:&quot; + getPackageName())));"
+        errorLine2="                ~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/drtamphuc/aiteam/PhoneSetupActivity.java"
+            line="95"
+            column="17"/>
+    </issue>
+
+    <issue
+        id="ObsoleteSdkInt"
+        message="Unnecessary; `SDK_INT` is always >= 24"
+        errorLine1="        if (Build.VERSION.SDK_INT >= 23) return checkSelfPermission(Manifest.permission.READ_EXTERNAL_STORAGE) == PackageManager.PERMISSION_GRANTED;"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/drtamphuc/aiteam/PhoneSetupActivity.java"
+            line="110"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="ObsoleteSdkInt"
+        message="Unnecessary; `SDK_INT` is never &lt; 24"
+        errorLine1="        if (Build.VERSION.SDK_INT &lt; 23) return true;"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/drtamphuc/aiteam/PhoneSetupActivity.java"
+            line="115"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="ObsoleteSdkInt"
+        message="Unnecessary; `SDK_INT` is always >= 24"
+        errorLine1="        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.M &amp;&amp; !Settings.canDrawOverlays(this)) {"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/drtamphuc/aiteam/QuickAssistActivity.java"
+            line="262"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="StaticFieldLeak"
+        message="Do not place Android context classes in static fields; this is a memory leak"
+        errorLine1="    private static Context app;"
+        errorLine2="            ~~~~~~">
+        <location
+            file="src/main/java/com/drtamphuc/aiteam/WidgetLive.java"
+            line="21"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="UnusedResources"
+        message="The resource `R.color.colorPrimary` appears to be unused"
+        errorLine1="    &lt;color name=&quot;colorPrimary&quot;>#0F766E&lt;/color>"
+        errorLine2="           ~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values/colors.xml"
+            line="3"
+            column="12"/>
+    </issue>
+
+    <issue
+        id="UnusedResources"
+        message="The resource `R.color.colorPrimaryDark` appears to be unused"
+        errorLine1="    &lt;color name=&quot;colorPrimaryDark&quot;>#0A100F&lt;/color>"
+        errorLine2="           ~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values/colors.xml"
+            line="4"
+            column="12"/>
+    </issue>
+
+    <issue
+        id="UnusedResources"
+        message="The resource `R.color.navigationColor` appears to be unused"
+        errorLine1="    &lt;color name=&quot;navigationColor&quot;>#F3F7F6&lt;/color>"
+        errorLine2="           ~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values/colors.xml"
+            line="5"
+            column="12"/>
+    </issue>
+
+    <issue
+        id="UnusedResources"
+        message="The resource `R.color.navigationColorDark` appears to be unused"
+        errorLine1="    &lt;color name=&quot;navigationColorDark&quot;>#0A100F&lt;/color>"
+        errorLine2="           ~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values/colors.xml"
+            line="6"
+            column="12"/>
+    </issue>
+
+    <issue
+        id="UnusedResources"
+        message="The resource `R.drawable.splash` appears to be unused">
+        <location
+            file="src/main/res/drawable/splash.png"/>
+    </issue>
+
+
+    <issue
+        id="IconLauncherShape"
+        message="Launcher icon used as round icon did not have a circular shape">
+        <location
+            file="src/main/res/mipmap-hdpi/ic_launcher_round.png"/>
+    </issue>
+
+    <issue
+        id="IconLauncherShape"
+        message="Launcher icon used as round icon did not have a circular shape">
+        <location
+            file="src/main/res/mipmap-mdpi/ic_launcher_round.png"/>
+    </issue>
+
+    <issue
+        id="IconLauncherShape"
+        message="Launcher icon used as round icon did not have a circular shape">
+        <location
+            file="src/main/res/mipmap-xhdpi/ic_launcher_round.png"/>
+    </issue>
+
+    <issue
+        id="IconLauncherShape"
+        message="Launcher icon used as round icon did not have a circular shape">
+        <location
+            file="src/main/res/mipmap-xxhdpi/ic_launcher_round.png"/>
+    </issue>
+
+    <issue
+        id="IconLauncherShape"
+        message="Launcher icon used as round icon did not have a circular shape">
+        <location
+            file="src/main/res/mipmap-xxxhdpi/ic_launcher_round.png"/>
+    </issue>
+
+    <issue
+        id="MonochromeLauncherIcon"
+        message="The application adaptive icon is missing a monochrome tag"
+        errorLine1="&lt;adaptive-icon xmlns:android=&quot;http://schemas.android.com/apk/res/android&quot;>"
+        errorLine2="^">
+        <location
+            file="src/main/res/mipmap-anydpi-v26/ic_launcher.xml"
+            line="2"
+            column="1"/>
+    </issue>
+
+    <issue
+        id="MonochromeLauncherIcon"
+        message="The application adaptive roundIcon is missing a monochrome tag"
+        errorLine1="&lt;adaptive-icon xmlns:android=&quot;http://schemas.android.com/apk/res/android&quot;>"
+        errorLine2="^">
+        <location
+            file="src/main/res/mipmap-anydpi-v26/ic_launcher_round.xml"
+            line="2"
+            column="1"/>
+    </issue>
+
+    <issue
+        id="IconLocation"
+        message="Found bitmap drawable `res/drawable/ic_shortcut_mic.png` in densityless folder">
+        <location
+            file="src/main/res/drawable/ic_shortcut_mic.png"/>
+    </issue>
+
+    <issue
+        id="IconLocation"
+        message="Found bitmap drawable `res/drawable/splash.png` in densityless folder">
+        <location
+            file="src/main/res/drawable/splash.png"/>
+    </issue>
+
+    <issue
+        id="IconDuplicates"
+        message="The following unrelated icon files have identical contents: ic_launcher.png, ic_launcher_round.png">
+        <location
+            file="src/main/res/mipmap-hdpi/ic_launcher_round.png"/>
+        <location
+            file="src/main/res/mipmap-hdpi/ic_launcher.png"/>
+    </issue>
+
+    <issue
+        id="IconDuplicates"
+        message="The following unrelated icon files have identical contents: ic_launcher.png, ic_launcher_round.png">
+        <location
+            file="src/main/res/mipmap-mdpi/ic_launcher_round.png"/>
+        <location
+            file="src/main/res/mipmap-mdpi/ic_launcher.png"/>
+    </issue>
+
+    <issue
+        id="IconDuplicates"
+        message="The following unrelated icon files have identical contents: ic_launcher.png, ic_launcher_round.png">
+        <location
+            file="src/main/res/mipmap-xhdpi/ic_launcher_round.png"/>
+        <location
+            file="src/main/res/mipmap-xhdpi/ic_launcher.png"/>
+    </issue>
+
+    <issue
+        id="IconDuplicates"
+        message="The following unrelated icon files have identical contents: ic_launcher.png, ic_launcher_round.png">
+        <location
+            file="src/main/res/mipmap-xxhdpi/ic_launcher_round.png"/>
+        <location
+            file="src/main/res/mipmap-xxhdpi/ic_launcher.png"/>
+    </issue>
+
+    <issue
+        id="IconDuplicates"
+        message="The following unrelated icon files have identical contents: ic_launcher.png, ic_launcher_round.png">
+        <location
+            file="src/main/res/mipmap-xxxhdpi/ic_launcher_round.png"/>
+        <location
+            file="src/main/res/mipmap-xxxhdpi/ic_launcher.png"/>
+    </issue>
+
+    <issue
+        id="SmallSp"
+        message="Avoid using sizes smaller than `11sp`: `10.5sp`"
+        errorLine1="                android:textSize=&quot;10.5sp&quot; />"
+        errorLine2="                ~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/layout/widget_aiteam_medium.xml"
+            line="82"
+            column="17"/>
+    </issue>
+
+    <issue
+        id="SmallSp"
+        message="Avoid using sizes smaller than `11sp`: `10.5sp`"
+        errorLine1="        android:textSize=&quot;10.5sp&quot; />"
+        errorLine2="        ~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/layout/widget_aiteam_small.xml"
+            line="64"
+            column="9"/>
+    </issue>
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <issue
+        id="ClickableViewAccessibility"
+        message="Custom view ``FrameLayout`` has `setOnTouchListener` called on it but does not override `performClick`"
+        errorLine1="        orbContainer.setOnTouchListener(new View.OnTouchListener() {"
+        errorLine2="        ^">
+        <location
+            file="src/main/java/com/drtamphuc/aiteam/FloatingBubbleService.java"
+            line="238"
+            column="9"/>
+    </issue>
+
+    <issue
+        id="ClickableViewAccessibility"
+        message="`onTouch` should call `View#performClick` when a click is detected"
+        errorLine1="            public boolean onTouch(View v, MotionEvent ev) {"
+        errorLine2="                           ~~~~~~~">
+        <location
+            file="src/main/java/com/drtamphuc/aiteam/FloatingBubbleService.java"
+            line="244"
+            column="28"/>
+    </issue>
+
+    <issue
+        id="SetTextI18n"
+        message="String literal in `setText` can not be translated. Use Android resources instead."
+        errorLine1="        orb.setText(&quot;✦ AI&quot;);"
+        errorLine2="                    ~~~~~~">
+        <location
+            file="src/main/java/com/drtamphuc/aiteam/FloatingBubbleService.java"
+            line="191"
+            column="21"/>
+    </issue>
+
+    <issue
+        id="SetTextI18n"
+        message="String literal in `setText` can not be translated. Use Android resources instead."
+        errorLine1="        dismissView.setText(&quot;×  Kéo xuống đây để ẩn bóng&quot;);"
+        errorLine2="                            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/drtamphuc/aiteam/FloatingBubbleService.java"
+            line="313"
+            column="29"/>
+    </issue>
+
+    <issue
+        id="SetTextI18n"
+        message="String literal in `setText` can not be translated. Use Android resources instead."
+        errorLine1="        title.setText(&quot;✦ Trợ lý AI Team&quot;);"
+        errorLine2="                      ~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/drtamphuc/aiteam/FloatingBubbleService.java"
+            line="445"
+            column="23"/>
+    </issue>
+
+    <issue
+        id="SetTextI18n"
+        message="String literal in `setText` can not be translated. Use Android resources instead."
+        errorLine1="        panelSubTv.setText(&quot;Sẵn sàng tương tác · Trí nhớ tạm tự xoá 00:00&quot;);"
+        errorLine2="                           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/drtamphuc/aiteam/FloatingBubbleService.java"
+            line="452"
+            column="28"/>
+    </issue>
+
+    <issue
+        id="SetTextI18n"
+        message="String literal in `setText` can not be translated. Use Android resources instead."
+        errorLine1="        panelSummaryTv.setText(&quot;Đang đồng bộ trạng thái Đội AI…&quot;);"
+        errorLine2="                               ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/drtamphuc/aiteam/FloatingBubbleService.java"
+            line="477"
+            column="32"/>
+    </issue>
+
+    <issue
+        id="SetTextI18n"
+        message="Do not concatenate text displayed with `setText`. Use resource string with placeholders."
+        errorLine1="                    panelInput.setText(&quot;Tóm tắt và hỗ trợ nhanh nội dung màn hình sau:\n&quot; + (txt.length() > 2600 ? txt.substring(0, 2600) : txt));"
+        errorLine2="                                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/drtamphuc/aiteam/FloatingBubbleService.java"
+            line="530"
+            column="40"/>
+    </issue>
+
+    <issue
+        id="SetTextI18n"
+        message="Do not concatenate text displayed with `setText`. Use resource string with placeholders."
+        errorLine1="            tv.setText((who.isEmpty() ? &quot;&quot; : (who + &quot;\n&quot;)) + text);"
+        errorLine2="                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/drtamphuc/aiteam/FloatingBubbleService.java"
+            line="629"
+            column="24"/>
+    </issue>
+
+    <issue
+        id="SetTextI18n"
+        message="String literal in `setText` can not be translated. Use Android resources instead."
+        errorLine1="            panelSubTv.setText(&quot;Đội AI đang xử lý…&quot;);"
+        errorLine2="                               ~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/drtamphuc/aiteam/FloatingBubbleService.java"
+            line="705"
+            column="32"/>
+    </issue>
+
+    <issue
+        id="SetTextI18n"
+        message="String literal in `setText` can not be translated. Use Android resources instead."
+        errorLine1="                    panelSubTv.setText(&quot;Sẵn sàng tương tác · Trí nhớ tạm tự xoá 00:00&quot;);"
+        errorLine2="                                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/drtamphuc/aiteam/FloatingBubbleService.java"
+            line="716"
+            column="40"/>
+    </issue>
+
+    <issue
+        id="SetTextI18n"
+        message="String literal in `setText` can not be translated. Use Android resources instead."
+        errorLine1="                    panelSubTv.setText(&quot;Chưa kết nối được máy chủ&quot;);"
+        errorLine2="                                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/drtamphuc/aiteam/FloatingBubbleService.java"
+            line="722"
+            column="40"/>
+    </issue>
+
+    <issue
+        id="SetTextI18n"
+        message="String literal in `setText` can not be translated. Use Android resources instead."
+        errorLine1="                        @Override public void onReadyForSpeech(Bundle params) { voiceBtn.setText(&quot;🔴 Đang nghe…&quot;); }"
+        errorLine2="                                                                                                 ~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/drtamphuc/aiteam/FloatingBubbleService.java"
+            line="743"
+            column="98"/>
+    </issue>
+
+    <issue
+        id="SetTextI18n"
+        message="String literal in `setText` can not be translated. Use Android resources instead."
+        errorLine1="                        @Override public void onEndOfSpeech() { isListening = false; voiceBtn.setText(&quot;🎙️ Nói lệnh&quot;); }"
+        errorLine2="                                                                                                      ~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/drtamphuc/aiteam/FloatingBubbleService.java"
+            line="747"
+            column="103"/>
+    </issue>
+
+    <issue
+        id="SetTextI18n"
+        message="String literal in `setText` can not be translated. Use Android resources instead."
+        errorLine1="                        @Override public void onError(int error) { isListening = false; voiceBtn.setText(&quot;🎙️ Nói lệnh&quot;); }"
+        errorLine2="                                                                                                         ~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/drtamphuc/aiteam/FloatingBubbleService.java"
+            line="748"
+            column="106"/>
+    </issue>
+
+    <issue
+        id="SetTextI18n"
+        message="String literal in `setText` can not be translated. Use Android resources instead."
+        errorLine1="                            voiceBtn.setText(&quot;🎙️ Nói lệnh&quot;);"
+        errorLine2="                                             ~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/drtamphuc/aiteam/FloatingBubbleService.java"
+            line="751"
+            column="46"/>
+    </issue>
+
+    <issue
+        id="SetTextI18n"
+        message="String literal in `setText` can not be translated. Use Android resources instead."
+        errorLine1="        if (voiceBtn != null) mainHandler.post(() -> voiceBtn.setText(&quot;🎙️ Nói lệnh&quot;));"
+        errorLine2="                                                                      ~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/drtamphuc/aiteam/FloatingBubbleService.java"
+            line="780"
+            column="71"/>
+    </issue>
+
+    <issue
+        id="SetTextI18n"
+        message="Do not concatenate text displayed with `setText`. Use resource string with placeholders."
+        errorLine1="        t.setText(&quot;AI Team chỉ ĐỌC các chỉ số bạn cho phép (bước chân, giấc ngủ, nhịp tim, huyết áp, SpO2, cân nặng) &quot;"
+        errorLine2="                  ^">
+        <location
+            file="src/main/java/com/drtamphuc/aiteam/HealthRationaleActivity.java"
+            line="16"
+            column="19"/>
+    </issue>
+
+    <issue
+        id="SetTextI18n"
+        message="String literal in `setText` can not be translated. Use Android resources instead."
+        errorLine1="        t.setText(&quot;AI Team chỉ ĐỌC các chỉ số bạn cho phép (bước chân, giấc ngủ, nhịp tim, huyết áp, SpO2, cân nặng) &quot;"
+        errorLine2="                  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/drtamphuc/aiteam/HealthRationaleActivity.java"
+            line="16"
+            column="19"/>
+    </issue>
+
+    <issue
+        id="SetTextI18n"
+        message="String literal in `setText` can not be translated. Use Android resources instead."
+        errorLine1="                + &quot;• Bạn có thể tắt từng nguồn hoặc xoá toàn bộ dữ liệu trong app: Đội AI → Trí nhớ &amp; Lịch → Cảm biến &amp; Dữ liệu sức khoẻ.&quot;);"
+        errorLine2="                  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/drtamphuc/aiteam/HealthRationaleActivity.java"
+            line="20"
+            column="19"/>
+    </issue>
+
+    <issue
+        id="SetTextI18n"
+        message="String literal in `setText` can not be translated. Use Android resources instead."
+        errorLine1="                inputBox.setText(&quot;Đọc nội dung trên màn hình này và hỗ trợ tôi: &quot;);"
+        errorLine2="                                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/drtamphuc/aiteam/QuickAssistActivity.java"
+            line="72"
+            column="34"/>
+    </issue>
+
+    <issue
+        id="SetTextI18n"
+        message="String literal in `setText` can not be translated. Use Android resources instead."
+        errorLine1="            statusTv.setText(&quot;✓ Đã chụp 1 ảnh xem trước. Bấm &apos;Giao việc&apos; nếu bạn đồng ý gửi cho AI Team.&quot;);"
+        errorLine2="                             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/drtamphuc/aiteam/QuickAssistActivity.java"
+            line="75"
+            column="30"/>
+    </issue>
+
+    <issue
+        id="SetTextI18n"
+        message="String literal in `setText` can not be translated. Use Android resources instead."
+        errorLine1="        title.setText(&quot;✨ Trợ lý Nhanh AI Team&quot;);"
+        errorLine2="                      ~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/drtamphuc/aiteam/QuickAssistActivity.java"
+            line="93"
+            column="23"/>
+    </issue>
+
+    <issue
+        id="SetTextI18n"
+        message="String literal in `setText` can not be translated. Use Android resources instead."
+        errorLine1="        sub.setText(&quot;Ghi nhớ tạm tự động xoá sạch lúc 00:00 · Chỉ chụp màn hình khi bạn cho phép&quot;);"
+        errorLine2="                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/drtamphuc/aiteam/QuickAssistActivity.java"
+            line="100"
+            column="21"/>
+    </issue>
+
+    <issue
+        id="SetTextI18n"
+        message="String literal in `setText` can not be translated. Use Android resources instead."
+        errorLine1="        statusTv.setText(&quot;Hệ thống Android sẽ hỏi xác nhận trước khi chụp 1 ảnh màn hình…&quot;);"
+        errorLine2="                         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/drtamphuc/aiteam/QuickAssistActivity.java"
+            line="249"
+            column="26"/>
+    </issue>
+
+    <issue
+        id="SetTextI18n"
+        message="String literal in `setText` can not be translated. Use Android resources instead."
+        errorLine1="            bubbleBtn.setText(&quot;🫧 Bật Bóng nổi&quot;);"
+        errorLine2="                              ~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/drtamphuc/aiteam/QuickAssistActivity.java"
+            line="258"
+            column="31"/>
+    </issue>
+
+    <issue
+        id="SetTextI18n"
+        message="String literal in `setText` can not be translated. Use Android resources instead."
+        errorLine1="        bubbleBtn.setText(&quot;Tắt Bóng nổi&quot;);"
+        errorLine2="                          ~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/drtamphuc/aiteam/QuickAssistActivity.java"
+            line="278"
+            column="27"/>
+    </issue>
+
+    <issue
+        id="SetTextI18n"
+        message="String literal in `setText` can not be translated. Use Android resources instead."
+        errorLine1="            statusTv.setText(&quot;Hãy nhập nội dung hoặc bấm Mic nói trước.&quot;);"
+        errorLine2="                             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/drtamphuc/aiteam/QuickAssistActivity.java"
+            line="285"
+            column="30"/>
+    </issue>
+
+    <issue
+        id="SetTextI18n"
+        message="String literal in `setText` can not be translated. Use Android resources instead."
+        errorLine1="        statusTv.setText(&quot;Đang gửi tới AI Team…&quot;);"
+        errorLine2="                         ~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/drtamphuc/aiteam/QuickAssistActivity.java"
+            line="299"
+            column="26"/>
+    </issue>
+
+    <issue
+        id="SetTextI18n"
+        message="String literal in `setText` can not be translated. Use Android resources instead."
+        errorLine1="                        statusTv.setText(&quot;✓ Phản hồi từ AI Team:&quot;);"
+        errorLine2="                                         ~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/drtamphuc/aiteam/QuickAssistActivity.java"
+            line="314"
+            column="42"/>
+    </issue>
+
+    <issue
+        id="SetTextI18n"
+        message="Do not concatenate text displayed with `setText`. Use resource string with placeholders."
+        errorLine1="                        statusTv.setText(&quot;✓ &quot; + res.optString(&quot;message&quot;, &quot;Đã lưu thành công!&quot;));"
+        errorLine2="                                         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/drtamphuc/aiteam/QuickAssistActivity.java"
+            line="318"
+            column="42"/>
+    </issue>
+
+    <issue
+        id="SetTextI18n"
+        message="String literal in `setText` can not be translated. Use Android resources instead."
+        errorLine1="                runOnUiThread(() -> statusTv.setText(&quot;Chưa ghép nối thiết bị — hãy mở AI Team → Đội AI → bấm &apos;Kích hoạt&apos;.&quot;));"
+        errorLine2="                                                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/drtamphuc/aiteam/QuickAssistActivity.java"
+            line="322"
+            column="54"/>
+    </issue>
+
+    <issue
+        id="SetTextI18n"
+        message="String literal in `setText` can not be translated. Use Android resources instead."
+        errorLine1="                statusTv.setText(&quot;Đã huỷ chụp màn hình.&quot;);"
+        errorLine2="                                 ~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/drtamphuc/aiteam/QuickAssistActivity.java"
+            line="350"
+            column="34"/>
+    </issue>
+
+    <issue
+        id="SetTextI18n"
+        message="String literal in `setText` can not be translated. Use Android resources instead."
+        errorLine1="        cancel.setText(&quot;Huỷ&quot;);"
+        errorLine2="                       ~~~~~">
+        <location
+            file="src/main/java/com/drtamphuc/aiteam/WidgetActionActivity.java"
+            line="105"
+            column="24"/>
+    </issue>
+
+    <issue
+        id="HardcodedText"
+        message="Hardcoded string &quot;Ghi chú&quot;, should use `@string` resource"
+        errorLine1="            android:gravity=&quot;center&quot; android:paddingHorizontal=&quot;12dp&quot; android:text=&quot;Ghi chú&quot; android:textColor=&quot;#7DD3FC&quot; android:textStyle=&quot;bold&quot; />"
+        errorLine2="                                                                      ~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/layout/os_widget.xml"
+            line="20"
+            column="71"/>
+    </issue>
+
+    <issue
+        id="HardcodedText"
+        message="Hardcoded string &quot;Ghi âm&quot;, should use `@string` resource"
+        errorLine1="            android:gravity=&quot;center&quot; android:paddingHorizontal=&quot;12dp&quot; android:text=&quot;Ghi âm&quot; android:textColor=&quot;#FDA4AF&quot; android:textStyle=&quot;bold&quot; />"
+        errorLine2="                                                                      ~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/layout/os_widget.xml"
+            line="22"
+            column="71"/>
+    </issue>
+
+    <issue
+        id="HardcodedText"
+        message="Hardcoded string &quot;Chào sếp · AI Team&quot;, should use `@string` resource"
+        errorLine1="                android:text=&quot;Chào sếp · AI Team&quot;"
+        errorLine2="                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/layout/widget_aiteam.xml"
+            line="37"
+            column="17"/>
+    </issue>
+
+    <issue
+        id="HardcodedText"
+        message="Hardcoded string &quot;📱&quot;, should use `@string` resource"
+        errorLine1="            android:text=&quot;📱&quot;"
+        errorLine2="            ~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/layout/widget_aiteam.xml"
+            line="59"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="HardcodedText"
+        message="Hardcoded string &quot;↻&quot;, should use `@string` resource"
+        errorLine1="            android:text=&quot;↻&quot;"
+        errorLine2="            ~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/layout/widget_aiteam.xml"
+            line="68"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="HardcodedText"
+        message="Hardcoded string &quot;⚡ Trưởng nhóm&quot;, should use `@string` resource"
+        errorLine1="            android:text=&quot;⚡ Trưởng nhóm&quot;"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/layout/widget_aiteam.xml"
+            line="89"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="HardcodedText"
+        message="Hardcoded string &quot;--%&quot;, should use `@string` resource"
+        errorLine1="            android:text=&quot;--%&quot;"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/layout/widget_aiteam.xml"
+            line="98"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="HardcodedText"
+        message="Hardcoded string &quot;● Claude ● ChatGPT ● Antigravity ● Copilot ● DeepSeek&quot;, should use `@string` resource"
+        errorLine1="        android:text=&quot;● Claude ● ChatGPT ● Antigravity ● Copilot ● DeepSeek&quot;"
+        errorLine2="        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/layout/widget_aiteam.xml"
+            line="122"
+            column="9"/>
+    </issue>
+
+    <issue
+        id="HardcodedText"
+        message="Hardcoded string &quot;🌿 Chạm ↻ để tải tiết khí hôm nay&quot;, should use `@string` resource"
+        errorLine1="            android:text=&quot;🌿 Chạm ↻ để tải tiết khí hôm nay&quot;"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/layout/widget_aiteam.xml"
+            line="146"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="HardcodedText"
+        message="Hardcoded string &quot;✅ Chưa có kết quả mới&quot;, should use `@string` resource"
+        errorLine1="            android:text=&quot;✅ Chưa có kết quả mới&quot;"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/layout/widget_aiteam.xml"
+            line="159"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="HardcodedText"
+        message="Hardcoded string &quot;⏰ Chưa có lịch nhắc&quot;, should use `@string` resource"
+        errorLine1="            android:text=&quot;⏰ Chưa có lịch nhắc&quot;"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/layout/widget_aiteam.xml"
+            line="172"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="HardcodedText"
+        message="Hardcoded string &quot;⚙️ Đang làm…&quot;, should use `@string` resource"
+        errorLine1="            android:text=&quot;⚙️ Đang làm…&quot;"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/layout/widget_aiteam.xml"
+            line="191"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="HardcodedText"
+        message="Hardcoded string &quot;📬 Mail&quot;, should use `@string` resource"
+        errorLine1="            android:text=&quot;📬 Mail&quot;"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/layout/widget_aiteam.xml"
+            line="226"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="HardcodedText"
+        message="Hardcoded string &quot;📤 0 chờ duyệt&quot;, should use `@string` resource"
+        errorLine1="            android:text=&quot;📤 0 chờ duyệt&quot;"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/layout/widget_aiteam.xml"
+            line="242"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="HardcodedText"
+        message="Hardcoded string &quot;💧 0/8&quot;, should use `@string` resource"
+        errorLine1="            android:text=&quot;💧 0/8&quot;"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/layout/widget_aiteam.xml"
+            line="255"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="HardcodedText"
+        message="Hardcoded string &quot;🔔 Mạng xã hội&quot;, should use `@string` resource"
+        errorLine1="                android:text=&quot;🔔 Mạng xã hội&quot;"
+        errorLine2="                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/layout/widget_aiteam.xml"
+            line="287"
+            column="17"/>
+    </issue>
+
+    <issue
+        id="HardcodedText"
+        message="Hardcoded string &quot;✨ Tóm tắt&quot;, should use `@string` resource"
+        errorLine1="                android:text=&quot;✨ Tóm tắt&quot;"
+        errorLine2="                ~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/layout/widget_aiteam.xml"
+            line="301"
+            column="17"/>
+    </issue>
+
+    <issue
+        id="HardcodedText"
+        message="Hardcoded string &quot;✓&quot;, should use `@string` resource"
+        errorLine1="                android:text=&quot;✓&quot;"
+        errorLine2="                ~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/layout/widget_aiteam.xml"
+            line="313"
+            column="17"/>
+    </issue>
+
+    <issue
+        id="HardcodedText"
+        message="Hardcoded string &quot;Chạm để bật quyền đọc thông báo cho AI Team.&quot;, should use `@string` resource"
+        errorLine1="            android:text=&quot;Chạm để bật quyền đọc thông báo cho AI Team.&quot;"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/layout/widget_aiteam.xml"
+            line="327"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="HardcodedText"
+        message="Hardcoded string &quot;🎙️ Nói&quot;, should use `@string` resource"
+        errorLine1="            android:text=&quot;🎙️ Nói&quot;"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/layout/widget_aiteam.xml"
+            line="347"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="HardcodedText"
+        message="Hardcoded string &quot;💬 Hỏi&quot;, should use `@string` resource"
+        errorLine1="            android:text=&quot;💬 Hỏi&quot;"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/layout/widget_aiteam.xml"
+            line="360"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="HardcodedText"
+        message="Hardcoded string &quot;📝 Nhớ&quot;, should use `@string` resource"
+        errorLine1="            android:text=&quot;📝 Nhớ&quot;"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/layout/widget_aiteam.xml"
+            line="372"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="HardcodedText"
+        message="Hardcoded string &quot;🖥️ PC&quot;, should use `@string` resource"
+        errorLine1="            android:text=&quot;🖥️ PC&quot;"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/layout/widget_aiteam.xml"
+            line="383"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="HardcodedText"
+        message="Hardcoded string &quot;⚡ Trưởng nhóm&quot;, should use `@string` resource"
+        errorLine1="                    android:text=&quot;⚡ Trưởng nhóm&quot;"
+        errorLine2="                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/layout/widget_aiteam_medium.xml"
+            line="48"
+            column="21"/>
+    </issue>
+
+    <issue
+        id="HardcodedText"
+        message="Hardcoded string &quot;--%&quot;, should use `@string` resource"
+        errorLine1="                    android:text=&quot;--%&quot;"
+        errorLine2="                    ~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/layout/widget_aiteam_medium.xml"
+            line="57"
+            column="21"/>
+    </issue>
+
+    <issue
+        id="HardcodedText"
+        message="Hardcoded string &quot;● ● ● ● ●&quot;, should use `@string` resource"
+        errorLine1="                android:text=&quot;● ● ● ● ●&quot;"
+        errorLine2="                ~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/layout/widget_aiteam_medium.xml"
+            line="80"
+            column="17"/>
+    </issue>
+
+    <issue
+        id="HardcodedText"
+        message="Hardcoded string &quot;↻&quot;, should use `@string` resource"
+        errorLine1="            android:text=&quot;↻&quot;"
+        errorLine2="            ~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/layout/widget_aiteam_medium.xml"
+            line="92"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="HardcodedText"
+        message="Hardcoded string &quot;✓ Đội AI đang rảnh&quot;, should use `@string` resource"
+        errorLine1="            android:text=&quot;✓ Đội AI đang rảnh&quot;"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/layout/widget_aiteam_medium.xml"
+            line="119"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="HardcodedText"
+        message="Hardcoded string &quot;🌿 Tiết khí hôm nay&quot;, should use `@string` resource"
+        errorLine1="            android:text=&quot;🌿 Tiết khí hôm nay&quot;"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/layout/widget_aiteam_medium.xml"
+            line="133"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="HardcodedText"
+        message="Hardcoded string &quot;✅ Chưa có kết quả mới&quot;, should use `@string` resource"
+        errorLine1="            android:text=&quot;✅ Chưa có kết quả mới&quot;"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/layout/widget_aiteam_medium.xml"
+            line="147"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="HardcodedText"
+        message="Hardcoded string &quot;🎙️ Nói&quot;, should use `@string` resource"
+        errorLine1="            android:text=&quot;🎙️ Nói&quot;"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/layout/widget_aiteam_medium.xml"
+            line="166"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="HardcodedText"
+        message="Hardcoded string &quot;💬 Hỏi&quot;, should use `@string` resource"
+        errorLine1="            android:text=&quot;💬 Hỏi&quot;"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/layout/widget_aiteam_medium.xml"
+            line="179"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="HardcodedText"
+        message="Hardcoded string &quot;📝 Nhớ&quot;, should use `@string` resource"
+        errorLine1="            android:text=&quot;📝 Nhớ&quot;"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/layout/widget_aiteam_medium.xml"
+            line="191"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="HardcodedText"
+        message="Hardcoded string &quot;📤 0&quot;, should use `@string` resource"
+        errorLine1="            android:text=&quot;📤 0&quot;"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/layout/widget_aiteam_medium.xml"
+            line="204"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="HardcodedText"
+        message="Hardcoded string &quot;--%&quot;, should use `@string` resource"
+        errorLine1="            android:text=&quot;--%&quot;"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/layout/widget_aiteam_small.xml"
+            line="39"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="HardcodedText"
+        message="Hardcoded string &quot;● ● ● ● ●&quot;, should use `@string` resource"
+        errorLine1="        android:text=&quot;● ● ● ● ●&quot;"
+        errorLine2="        ~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/layout/widget_aiteam_small.xml"
+            line="62"
+            column="9"/>
+    </issue>
+
+    <issue
+        id="HardcodedText"
+        message="Hardcoded string &quot;✓ Đội AI sẵn sàng&quot;, should use `@string` resource"
+        errorLine1="        android:text=&quot;✓ Đội AI sẵn sàng&quot;"
+        errorLine2="        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/layout/widget_aiteam_small.xml"
+            line="75"
+            column="9"/>
+    </issue>
+
+    <issue
+        id="HardcodedText"
+        message="Hardcoded string &quot;🎙️&quot;, should use `@string` resource"
+        errorLine1="            android:text=&quot;🎙️&quot;"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/layout/widget_aiteam_small.xml"
+            line="93"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="HardcodedText"
+        message="Hardcoded string &quot;💬&quot;, should use `@string` resource"
+        errorLine1="            android:text=&quot;💬&quot;"
+        errorLine2="            ~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/layout/widget_aiteam_small.xml"
+            line="105"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="HardcodedText"
+        message="Hardcoded string &quot;📤&quot;, should use `@string` resource"
+        errorLine1="            android:text=&quot;📤&quot;"
+        errorLine2="            ~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/layout/widget_aiteam_small.xml"
+            line="116"
+            column="13"/>
+    </issue>
+
+</issues>

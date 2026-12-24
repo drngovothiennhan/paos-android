@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Robot PAOS "quả cầu kính" bản tĩnh cho widget: cùng hình với Robot.kt trong app
+     (vành cực quang, đầu cầu kính ngọc, kính mặt tối, mắt sáng, miệng cười). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="48dp" android:height="48dp" android:viewportWidth="100" android:viewportHeight="100">
+    <!-- Vành cực quang -->
+    <path android:pathData="M50,12a38,38 0 1,1 0,76a38,38 0 1,1 0,-76" android:strokeWidth="3.2" android:fillColor="#00000000">
+        <aapt:attr name="android:strokeColor">
+            <gradient android:type="sweep" android:centerX="50" android:centerY="50">
+                <item android:offset="0" android:color="#FF41E0C0" />
+                <item android:offset="0.3" android:color="#FF7B8CFF" />
+                <item android:offset="0.55" android:color="#FFE38BFF" />
+                <item android:offset="0.8" android:color="#FFFFC37A" />
+                <item android:offset="1" android:color="#FF41E0C0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Đầu: quả cầu kính -->
+    <path android:pathData="M50,16a34,34 0 1,1 0,68a34,34 0 1,1 0,-68">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="radial" android:centerX="38" android:centerY="34" android:gradientRadius="58">
+                <item android:offset="0" android:color="#FFFFFFFF" />
+                <item android:offset="0.5" android:color="#FF9DCFC3" />
+                <item android:offset="1" android:color="#FF236B5B" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Kính mặt -->
+    <path android:pathData="M33.5,35.7h33a16.3,16.3 0 0 1 0,32.6h-33a16.3,16.3 0 0 1 0,-32.6z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="linear" android:startX="50" android:startY="35.7" android:endX="50" android:endY="68.3">
+                <item android:offset="0" android:color="#FF1A2342" />
+                <item android:offset="1" android:color="#FF070B18" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <path android:pathData="M34,39h13a2.3,2.3 0 0 1 0,4.6h-13a2.3,2.3 0 0 1 0,-4.6z" android:fillColor="#1AFFFFFF" />
+    <!-- Mắt -->
+    <path android:pathData="M39.8,46.6a3.8,5 0 1,0 0.01,0z" android:fillColor="#FFBFFFF1" />
+    <path android:pathData="M60.2,46.6a3.8,5 0 1,0 0.01,0z" android:fillColor="#FFBFFFF1" />
+    <!-- Miệng cười -->
+    <path android:pathData="M45,60.5Q50,64.5 55,60.5" android:strokeColor="#FFBFFFF1" android:strokeWidth="2" android:strokeLineCap="round" android:fillColor="#00000000" />
+</vector>

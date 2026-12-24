@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Cửa sổ của PAOS (cả bản app thường lẫn launcher): nền đúng màu giao diện ngay khung đầu tiên,
+         thanh trạng thái/điều hướng trong suốt → không nháy đen, không lệch thanh khi đổi qua lại launcher gốc. -->
+    <style name="Theme.PaosHome" parent="@android:style/Theme.DeviceDefault.Light.NoActionBar">
+        <item name="android:windowBackground">@color/paos_bg</item>
+        <item name="android:colorBackground">@color/paos_bg</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowDrawsSystemBarBackgrounds">true</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+</resources>

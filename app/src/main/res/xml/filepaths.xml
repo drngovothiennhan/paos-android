@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <files-path path="twa_splash/" name="twa_splash" />
+    <cache-path path="updates/" name="apk_updates" />
+    <!-- Ảnh chụp tài liệu cho Quét chữ (thiếu dòng này làm app văng khi mở Quét chữ) -->
+    <cache-path path="scan/" name="scan" />
+    <!-- Tài liệu Văn phòng mở bằng app khác trên máy -->
+    <external-files-path path="PersonalAIOS/" name="paos" />
+    <cache-path path="van-phong/" name="van_phong" />
+    <!-- Tệp của cuộc trò chuyện tải về để mở bằng app khác -->
+    <cache-path path="tep-cuoc/" name="tep_cuoc" />
+    <!-- Ảnh đã lưu trong Không gian, để chia sẻ sang app khác -->
+    <files-path path="khong-gian/" name="khong_gian" />
+    <!-- Ảnh chụp từ camera để đính kèm vào khung Trợ lý -->
+    <cache-path path="camera/" name="camera" />
+    <cache-path path="chia-se/" name="chia_se" />
+</paths>

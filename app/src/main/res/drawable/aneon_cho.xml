@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Sinh từ tools/icon-app.py -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt" android:width="56dp" android:height="56dp" android:viewportWidth="96" android:viewportHeight="96">
+    <path android:pathData="M28,0h40a28,28 0 0 1 28,28v40a28,28 0 0 1 -28,28h-40a28,28 0 0 1 -28,-28v-40a28,28 0 0 1 28,-28z"><aapt:attr name="android:fillColor"><gradient android:type="linear" android:startX="20" android:startY="0" android:endX="70" android:endY="96" android:startColor="#1B1650" android:endColor="#0A0A24"/></aapt:attr></path>
+    <path android:pathData="M28,2.5h40a25.5,25.5 0 0 1 25.5,25.5v40a25.5,25.5 0 0 1 -25.5,25.5h-40a25.5,25.5 0 0 1 -25.5,-25.5v-40a25.5,25.5 0 0 1 25.5,-25.5z" android:strokeWidth="5"><aapt:attr name="android:strokeColor"><gradient android:type="linear" android:startX="0" android:startY="0" android:endX="96" android:endY="96" android:startColor="#22D3EE" android:endColor="#D946EF"/></aapt:attr></path>
+    <group android:scaleX="0.84" android:scaleY="0.84" android:pivotX="48" android:pivotY="48">
+    <path android:pathData="M25,38h46a5,5 0 0 1 5,5v28a5,5 0 0 1 -5,5h-46a5,5 0 0 1 -5,-5v-28a5,5 0 0 1 5,-5z"><aapt:attr name="android:fillColor"><gradient android:type="linear" android:startX="20" android:startY="16" android:endX="70" android:endY="80" android:startColor="#66D9AE" android:endColor="#66D9AE"/></aapt:attr></path>
+    <path android:fillColor="#254354" android:pathData="M56,52h8a3,3 0 0 1 3,3v18a3,3 0 0 1 -3,3h-8a3,3 0 0 1 -3,-3v-18a3,3 0 0 1 3,-3z"/>
+    <path android:fillColor="#D07BFF" android:pathData="M31,52h12a3,3 0 0 1 3,3v8a3,3 0 0 1 -3,3h-12a3,3 0 0 1 -3,-3v-8a3,3 0 0 1 3,-3z"/>
+    <path android:pathData="M22,20h52l8,18a8.5,8.5 0 0 1 -17,0a8.5,8.5 0 0 1 -17,0a8.5,8.5 0 0 1 -17,0a8.5,8.5 0 0 1 -17,0z"><aapt:attr name="android:fillColor"><gradient android:type="linear" android:startX="20" android:startY="16" android:endX="70" android:endY="80" android:startColor="#66D9AE" android:endColor="#66D9AE"/></aapt:attr></path>
+    <path android:fillColor="#35676A" android:pathData="M22,20h11l-2,18a8.5,8.5 0 0 1 -17,0zM48,20h13l4,18a8.5,8.5 0 0 1 -17,0z"/>
+    </group>
+</vector>

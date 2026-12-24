@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Sinh từ tools/icon-app.py -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt" android:width="56dp" android:height="56dp" android:viewportWidth="96" android:viewportHeight="96">
+    <path android:fillColor="#1E293B" android:pathData="M14,0h68a14,14 0 0 1 14,14v68a14,14 0 0 1 -14,14h-68a14,14 0 0 1 -14,-14v-68a14,14 0 0 1 14,-14z"/>
+    <path android:fillColor="#7B88FF" android:pathData="M0,82h96v0a14,14 0 0 1 -14,14H14a14,14 0 0 1 -14,-14z"/>
+    <group android:scaleX="0.84" android:scaleY="0.84" android:pivotX="48" android:pivotY="48">
+    <path android:fillColor="#FFFFFF" android:pathData="M29,21h8a8,8 0 0 1 8,8v8a8,8 0 0 1 -8,8h-8a8,8 0 0 1 -8,-8v-8a8,8 0 0 1 8,-8z"/>
+    <path android:fillColor="#FFFFFF" android:pathData="M51,33a12,12 0 1 0 24,0a12,12 0 1 0 -24,0z"/>
+    <path android:fillColor="#FFFFFF" android:pathData="M29,51h8a8,8 0 0 1 8,8v8a8,8 0 0 1 -8,8h-8a8,8 0 0 1 -8,-8v-8a8,8 0 0 1 8,-8z"/>
+    <path android:fillColor="#7B88FF" android:pathData="M59,51h8a8,8 0 0 1 8,8v8a8,8 0 0 1 -8,8h-8a8,8 0 0 1 -8,-8v-8a8,8 0 0 1 8,-8z"/>
+    </group>
+</vector>

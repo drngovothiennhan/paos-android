@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Ảnh và chữ trong Không gian chỉ nằm trên máy này. -->
+<full-backup-content>
+    <exclude domain="file" path="khong-gian/" />
+</full-backup-content>

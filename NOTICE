@@ -1,0 +1,12 @@
+PAOS (PersonalAIOS) - ứng dụng Android bản công khai
+Copyright 2026 Ngô Võ Thiện Nhân
+
+Theo Apache License 2.0 (xem LICENSE). Tên "PAOS" và biểu tượng không được cấp theo giấy phép này: bản fork phải đổi tên.
+
+Phần mềm bên thứ ba (giấy phép riêng, KHÔNG thuộc Apache của dự án này khi ghi khác):
+- AndroidX, Jetpack Compose, Room, WorkManager, androidbrowserhelper, LiteRT-LM: Apache-2.0.
+- ML Kit text-recognition, ML Kit GenAI Prompt (Gemini Nano/AICore): điều khoản dịch vụ của Google.
+- Mô hình AI (Gemma, Qwen3, PAOS Brain) không nằm trong kho; người dùng tải riêng, mỗi mô hình theo giấy phép của nó.
+
+Developed with the assistance of Claude (Anthropic).
+Phát triển với sự hỗ trợ của Claude (Anthropic).

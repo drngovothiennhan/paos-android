@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Sinh từ tools/icon-app.py -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt" android:width="56dp" android:height="56dp" android:viewportWidth="96" android:viewportHeight="96">
+    <path android:fillColor="#1E293B" android:pathData="M14,0h68a14,14 0 0 1 14,14v68a14,14 0 0 1 -14,14h-68a14,14 0 0 1 -14,-14v-68a14,14 0 0 1 14,-14z"/>
+    <path android:fillColor="#FF966C" android:pathData="M0,82h96v0a14,14 0 0 1 -14,14H14a14,14 0 0 1 -14,-14z"/>
+    <group android:scaleX="0.84" android:scaleY="0.84" android:pivotX="48" android:pivotY="48">
+    <path android:pathData="M29,20h38a10,10 0 0 1 10,10v36a10,10 0 0 1 -10,10h-38a10,10 0 0 1 -10,-10v-36a10,10 0 0 1 10,-10z"><aapt:attr name="android:fillColor"><gradient android:type="linear" android:startX="20" android:startY="16" android:endX="70" android:endY="80" android:startColor="#FFFFFF" android:endColor="#FFFFFF"/></aapt:attr></path>
+    <path android:fillColor="#FF966C" android:pathData="M29,20h38a10,10 0 0 1 10,10v7H19v-7a10,10 0 0 1 10,-10z"/>
+    <path android:pathData="M34,15v10M62,15v10" android:strokeColor="#FFFFFF" android:strokeWidth="5.5" android:strokeLineCap="round" android:strokeLineJoin="round"/>
+    <path android:fillColor="#FF966C" android:pathData="M30.5,45h5a2.5,2.5 0 0 1 2.5,2.5v4a2.5,2.5 0 0 1 -2.5,2.5h-5a2.5,2.5 0 0 1 -2.5,-2.5v-4a2.5,2.5 0 0 1 2.5,-2.5z"/>
+    <path android:fillColor="#FF966C" android:pathData="M45.5,45h5a2.5,2.5 0 0 1 2.5,2.5v4a2.5,2.5 0 0 1 -2.5,2.5h-5a2.5,2.5 0 0 1 -2.5,-2.5v-4a2.5,2.5 0 0 1 2.5,-2.5z"/>
+    <path android:fillColor="#FF966C" android:pathData="M60.5,45h5a2.5,2.5 0 0 1 2.5,2.5v4a2.5,2.5 0 0 1 -2.5,2.5h-5a2.5,2.5 0 0 1 -2.5,-2.5v-4a2.5,2.5 0 0 1 2.5,-2.5z"/>
+    <path android:fillColor="#FF966C" android:pathData="M30.5,59h5a2.5,2.5 0 0 1 2.5,2.5v4a2.5,2.5 0 0 1 -2.5,2.5h-5a2.5,2.5 0 0 1 -2.5,-2.5v-4a2.5,2.5 0 0 1 2.5,-2.5z"/>
+    <path android:fillColor="#FF966C" android:pathData="M45.5,59h5a2.5,2.5 0 0 1 2.5,2.5v4a2.5,2.5 0 0 1 -2.5,2.5h-5a2.5,2.5 0 0 1 -2.5,-2.5v-4a2.5,2.5 0 0 1 2.5,-2.5z"/>
+    </group>
+</vector>

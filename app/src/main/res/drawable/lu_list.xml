@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Sinh từ tools/icon-paos.py -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:pathData="M2.9,6a1.5,1.5 0 1 0 3,0a1.5,1.5 0 1 0 -3,0z" android:fillColor="#FF000000"/>
+    <path android:pathData="M2.9,12a1.5,1.5 0 1 0 3,0a1.5,1.5 0 1 0 -3,0z" android:fillColor="#FF000000"/>
+    <path android:pathData="M2.9,18a1.5,1.5 0 1 0 3,0a1.5,1.5 0 1 0 -3,0z" android:fillColor="#FF000000"/>
+    <path android:pathData="M9,6h11.4M9,12h11.4M9,18h7.6" android:fillColor="#00000000" android:strokeColor="#FF000000" android:strokeWidth="2" android:strokeLineCap="round" android:strokeLineJoin="round"/>
+</vector>

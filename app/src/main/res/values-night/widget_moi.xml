@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="wm_nen">#F21A201E</color>
+    <color name="wm_vien">#1FFFFFFF</color>
+    <color name="wm_chu">#FFF1F5F3</color>
+    <color name="wm_phu">#FFA9B6B1</color>
+    <color name="wm_nhan">#FF5CC9BB</color>
+    <color name="wm_tren_nhan">#FF06201C</color>
+    <color name="wm_nut">#265CC9BB</color>
+</resources>

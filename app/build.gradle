@@ -1,0 +1,124 @@
+plugins {
+    id 'com.android.application'
+    id 'org.jetbrains.kotlin.plugin.compose'
+    id 'com.google.devtools.ksp'
+}
+
+// Mật khẩu ký app đọc từ keystore.properties (không đưa lên kho) hoặc biến môi trường.
+def ksProps = new Properties()
+rootProject.file('keystore.properties').with { if (it.exists()) it.withInputStream { s -> ksProps.load(new InputStreamReader(s, 'UTF-8')) } }
+
+def playStore = project.hasProperty('googlePlay')
+def community = playStore || project.hasProperty('congKhai')
+android {
+    namespace 'com.drtamphuc.aiteam'
+    compileSdk 36
+
+    defaultConfig {
+        applicationId 'com.drtamphuc.aiteam'
+        minSdk 24
+        targetSdk (playStore ? 36 : 35)
+        versionCode 189
+        versionName '2.51.9'
+        // Cả điện thoại và máy tính bảng của sếp đều là arm64; bỏ ABI khác cho gọn.
+        ndk { abiFilters 'arm64-v8a' }
+        resValue 'bool', 'paos_cong_khai', community.toString()
+        resValue 'bool', 'paos_play', playStore.toString()
+    }
+
+    signingConfigs {
+        release {
+            storeFile file(System.getenv('AITEAM_KEYSTORE') ?: '../aiteam-release.jks')
+            storePassword System.getenv('AITEAM_STORE_PASSWORD') ?: ksProps['storePassword']
+            keyAlias 'aiteam'
+            keyPassword System.getenv('AITEAM_KEY_PASSWORD') ?: ksProps['keyPassword']
+            enableV1Signing true
+            enableV2Signing true
+        }
+    }
+
+    buildTypes {
+        release {
+            signingConfig signingConfigs.release
+            minifyEnabled true
+            shrinkResources true
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+        // java.time (hạn việc) chạy được cả trên Android 7
+        coreLibraryDesugaringEnabled true
+    }
+
+    // Lỗi NewApi có sẵn của phần Java cũ được ghi vào baseline; lỗi mới vẫn làm hỏng build.
+    lint { baseline = file('lint-baseline.xml') }
+
+    testOptions {
+        unitTests {
+            includeAndroidResources = true
+            all {
+                // Mỗi lớp test một tiến trình: Compose/Room còn sót từ lớp trước từng làm lớp sau treo "not idle".
+                forkEvery = 1
+                // Chụp ảnh màn hình khi chạy test: -Pchup
+                if (project.hasProperty('chup')) systemProperty 'roborazzi.test.record', 'true'
+            }
+        }
+    }
+
+    buildFeatures { compose true; resValues true }
+
+    // -PcongKhai: bản phát cho người ngoài, gỡ Trợ năng và Đọc thông báo (Play Protect chặn cài ngoài Play nếu app khai hai quyền này).
+    if (community) sourceSets {
+        release { manifest.srcFile(playStore ? "src/play/AndroidManifest.xml" : "src/congkhai/AndroidManifest.xml") }
+        debug { manifest.srcFile(playStore ? "src/play/AndroidManifest.xml" : "src/congkhai/AndroidManifest.xml") }
+    }
+
+}
+
+kotlin {
+    compilerOptions { jvmTarget = org.jetbrains.kotlin.gradle.dsl.JvmTarget.JVM_17 }
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8' // chữ tiếng Việt trong mã Java
+}
+
+dependencies {
+    coreLibraryDesugaring 'com.android.tools:desugar_jdk_libs:2.1.5'
+    implementation 'com.google.androidbrowserhelper:androidbrowserhelper:2.5.0'
+    implementation 'com.google.mlkit:text-recognition:16.0.1'
+    // Đọc chữ Hán và dịch ngay trên máy, không cần khóa AI
+    implementation 'com.google.android.gms:play-services-mlkit-text-recognition-chinese:16.0.1'
+    implementation 'com.google.mlkit:translate:17.0.3'
+    implementation 'com.google.mlkit:image-labeling:17.0.9'
+    implementation 'com.google.android.gms:play-services-mlkit-subject-segmentation:16.0.0-beta1'
+    implementation 'androidx.exifinterface:exifinterface:1.4.1'
+
+    def composeBom = platform('androidx.compose:compose-bom:2024.06.00')
+    implementation composeBom
+    implementation 'androidx.compose.material3:material3'
+    implementation 'androidx.compose.ui:ui'
+    implementation 'androidx.compose.material:material-icons-extended'
+    implementation 'androidx.activity:activity-compose:1.9.0'
+    implementation 'androidx.lifecycle:lifecycle-runtime-compose:2.8.2'
+    implementation 'androidx.room:room-runtime:2.7.2'
+    implementation 'androidx.room:room-ktx:2.7.2'
+    ksp 'androidx.room:room-compiler:2.7.2'
+    implementation 'androidx.work:work-runtime-ktx:2.9.0'
+    testImplementation 'androidx.work:work-testing:2.9.0'
+    implementation 'com.google.ai.edge.litertlm:litertlm-android:0.20.1'
+    // AI hệ thống (Gemini Nano qua AICore), không phải tải mô hình
+    implementation 'com.google.mlkit:genai-prompt:1.0.0'
+    testImplementation 'junit:junit:4.13.2'
+    testImplementation 'org.json:json:20240303'
+    testImplementation composeBom
+    testImplementation 'androidx.compose.ui:ui-test-junit4'
+    debugImplementation composeBom
+    debugImplementation 'androidx.compose.ui:ui-test-manifest'
+    testImplementation 'org.robolectric:robolectric:4.13'
+    testImplementation 'io.github.takahirom.roborazzi:roborazzi:1.26.0'
+    testImplementation 'io.github.takahirom.roborazzi:roborazzi-compose:1.26.0'
+}

@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Widget PAOS cỡ Vừa (4×2): robot + lời chào/số liệu + nút nói, danh sách KÉO CUỘN việc và thông báo. -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent">
+    <ImageView android:id="@+id/os_nen" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="fitXY" android:src="@drawable/os_widget_bg" android:importantForAccessibility="no" />
+    <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:padding="8dp">
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:gravity="center_vertical" android:orientation="horizontal">
+        <FrameLayout android:id="@+id/os_robot" android:layout_width="40dp" android:layout_height="40dp"
+            android:contentDescription="Robot PAOS, chạm để nói">
+            <!-- Robot chớp mắt, liếc: 4 khung nhỏ lật chậm (chỉ vùng robot vẽ lại, rất nhẹ). Tắt hiệu ứng thì 4 khung giống nhau. -->
+            <ViewFlipper android:id="@+id/os_robot_flip" android:layout_width="match_parent" android:layout_height="match_parent" android:autoStart="true" android:flipInterval="900">
+                <ImageView android:id="@+id/os_robot_a" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="fitCenter" />
+                <ImageView android:id="@+id/os_robot_b" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="fitCenter" />
+                <ImageView android:id="@+id/os_robot_c" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="fitCenter" />
+                <ImageView android:id="@+id/os_robot_d" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="fitCenter" />
+            </ViewFlipper>
+            <TextView android:id="@+id/os_badge" android:layout_width="wrap_content" android:layout_height="16dp"
+                android:layout_gravity="top|end" android:minWidth="16dp" android:gravity="center"
+                android:background="@drawable/os_widget_badge" android:paddingHorizontal="4dp"
+                android:textColor="#FFFFFF" android:textSize="10sp" android:textStyle="bold" android:visibility="gone" />
+        </FrameLayout>
+        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+            android:layout_marginStart="8dp" android:orientation="vertical">
+            <TextView android:id="@+id/os_title" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:maxLines="1" android:ellipsize="end" android:textColor="#FFFFFF" android:textSize="14sp" android:textStyle="bold" />
+            <TextView android:id="@+id/os_sub" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:maxLines="1" android:ellipsize="end" android:textColor="#E6FFFFFF" android:textSize="11sp" />
+        </LinearLayout>
+        <!-- Mặt trăng/mặt trời: ô riêng, chữ tiêu đề cắt trước ô này nên không bao giờ đè lên. -->
+        <ImageView android:id="@+id/os_mat" android:layout_width="32dp" android:layout_height="32dp" android:layout_marginEnd="6dp"
+            android:scaleType="fitCenter" android:visibility="gone" android:importantForAccessibility="no" />
+        <ImageView android:id="@+id/os_ask" android:layout_width="34dp" android:layout_height="34dp"
+            android:background="@drawable/os_widget_btn" android:padding="8dp"
+            android:contentDescription="Hỏi PAOS" android:src="@drawable/lu_bot" android:tint="#FFFFFF" />
+        <ImageView android:id="@+id/os_mic" android:layout_width="34dp" android:layout_height="34dp"
+            android:layout_marginStart="6dp" android:background="@drawable/os_widget_btn" android:padding="8dp"
+            android:contentDescription="Nói lệnh" android:src="@drawable/lu_mic" android:tint="#FFFFFF" />
+    </LinearLayout>
+
+    <FrameLayout android:layout_width="match_parent" android:layout_height="0dp"
+        android:layout_marginTop="6dp" android:layout_weight="1">
+        <ListView android:id="@+id/os_list" android:layout_width="match_parent" android:layout_height="match_parent"
+            android:divider="@android:color/transparent" android:dividerHeight="5dp" android:scrollbars="none" />
+        <LinearLayout android:id="@+id/os_empty" android:layout_width="match_parent" android:layout_height="match_parent"
+            android:orientation="vertical" android:gravity="center_vertical" android:paddingStart="4dp" android:paddingEnd="4dp">
+            <TextView android:id="@+id/os_tin_nguon" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:maxLines="1" android:ellipsize="end" android:text="📰 Bảng tin"
+                android:textColor="#B3FFFFFF" android:textSize="11sp" />
+            <TextView android:id="@+id/os_tin_tieu" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="2dp" android:maxLines="3" android:ellipsize="end" android:text="Không có gì cần sếp lúc này"
+                android:textColor="#FFFFFFFF" android:textSize="13sp" android:textStyle="bold" />
+            <TextView android:id="@+id/os_tin_mota" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="2dp" android:maxLines="1" android:ellipsize="end" android:text=""
+                android:textColor="#CCFFFFFF" android:textSize="11sp" />
+        </LinearLayout>
+    </FrameLayout>
+</LinearLayout>
+</FrameLayout>

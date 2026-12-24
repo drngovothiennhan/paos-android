@@ -1,0 +1,17 @@
+keystore.properties
+local.properties
+*.jks
+*.keystore
+*.apk
+*.aab
+.kotlin/
+.gradle-home/
+.tools/
+*.p12
+*.pem
+*.key
+**/google-services.json
+.sdk/
+build/
+.gradle/
+.idea/

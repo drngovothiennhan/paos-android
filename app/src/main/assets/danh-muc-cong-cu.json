@@ -1,0 +1,32 @@
+{
+  "phienBan": 1,
+  "ghiChu": "Danh mục này chỉ là đường dẫn tới trang chính thức. PAOS không giữ mật khẩu của bất kỳ dịch vụ nào. Bạn tự đăng nhập bằng tài khoản của chính bạn. Gói và giá do từng hãng quy định, có thể thay đổi.",
+  "nhom": [
+    { "id": "tro-chuyen", "ten": "Trò chuyện với AI (đăng nhập tài khoản của bạn)", "moTa": "Mở trang chính thức, đăng nhập và dùng ngay. Có hãng cho dùng miễn phí giới hạn.", "muc": [
+      { "ten": "ChatGPT", "hang": "OpenAI", "url": "https://chatgpt.com", "moTa": "Trợ lý trò chuyện phổ biến, viết, hỏi đáp, phân tích tệp." },
+      { "ten": "Claude", "hang": "Anthropic", "url": "https://claude.ai", "moTa": "Viết, đọc tài liệu dài, lập trình." },
+      { "ten": "Gemini", "hang": "Google", "url": "https://gemini.google.com", "moTa": "Dùng tài khoản Google, liên kết Gmail, Drive." },
+      { "ten": "DeepSeek", "hang": "DeepSeek", "url": "https://chat.deepseek.com", "moTa": "Trả lời nhanh, tốt với tiếng Việt và suy luận." },
+      { "ten": "Microsoft Copilot", "hang": "Microsoft", "url": "https://copilot.microsoft.com", "moTa": "Dùng tài khoản Microsoft, tích hợp Windows và Office." },
+      { "ten": "Le Chat", "hang": "Mistral", "url": "https://chat.mistral.ai", "moTa": "Trợ lý của hãng Mistral (Pháp)." }
+    ]},
+    { "id": "khoa-api", "ten": "Lấy khóa API để nối vào PAOS", "moTa": "Khóa API do bạn tự tạo và tự trả phí. Xem hướng dẫn từng bước trong PAOS (Cài đặt → Hướng dẫn nối AI).", "muc": [
+      { "ten": "Khóa API Claude", "hang": "Anthropic", "url": "https://console.anthropic.com/settings/keys", "moTa": "Trang tạo khóa của Anthropic." },
+      { "ten": "Khóa API ChatGPT", "hang": "OpenAI", "url": "https://platform.openai.com/api-keys", "moTa": "Trang tạo khóa của OpenAI." },
+      { "ten": "Khóa API Gemini", "hang": "Google", "url": "https://aistudio.google.com/apikey", "moTa": "Google AI Studio, có mức dùng thử miễn phí giới hạn." },
+      { "ten": "Khóa API DeepSeek", "hang": "DeepSeek", "url": "https://platform.deepseek.com/api_keys", "moTa": "Trang tạo khóa của DeepSeek." }
+    ]},
+    { "id": "ai-mo", "ten": "AI và công cụ mã nguồn mở", "moTa": "Chạy AI ngay trên máy của bạn hoặc dùng miễn phí.", "muc": [
+      { "ten": "Ollama", "hang": "Ollama", "url": "https://ollama.com", "moTa": "Chạy mô hình AI trên máy tính cá nhân." },
+      { "ten": "LM Studio", "hang": "LM Studio", "url": "https://lmstudio.ai", "moTa": "Ứng dụng có giao diện để tải và chạy mô hình trên máy." },
+      { "ten": "Hugging Face", "hang": "Hugging Face", "url": "https://huggingface.co", "moTa": "Kho mô hình AI mở." },
+      { "ten": "Google Colab", "hang": "Google", "url": "https://colab.research.google.com", "moTa": "Chạy mã Python và mô hình trên máy chủ Google, có mức miễn phí giới hạn." },
+      { "ten": "n8n", "hang": "n8n", "url": "https://n8n.io", "moTa": "Tự động hóa công việc bằng sơ đồ khối." }
+    ]},
+    { "id": "mcp", "ten": "MCP (nối AI với công cụ)", "moTa": "MCP là chuẩn để AI dùng công cụ như đọc tệp, tìm web, lịch. Phần lớn chạy trên máy tính. Hãy chỉ cài máy chủ MCP từ nguồn bạn tin cậy.", "muc": [
+      { "ten": "Giới thiệu MCP", "hang": "Model Context Protocol", "url": "https://modelcontextprotocol.io", "moTa": "Tài liệu chính thức của chuẩn MCP." },
+      { "ten": "Máy chủ MCP mẫu", "hang": "Model Context Protocol", "url": "https://github.com/modelcontextprotocol/servers", "moTa": "Danh sách máy chủ MCP mẫu và cộng đồng." },
+      { "ten": "Smithery", "hang": "Smithery", "url": "https://smithery.ai", "moTa": "Thư viện máy chủ MCP." }
+    ]}
+  ]
+}

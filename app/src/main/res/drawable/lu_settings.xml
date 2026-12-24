@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Sinh từ tools/icon-paos.py -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:pathData="M9.93,5.31L10.21,2.67L13.79,2.67L14.07,5.31L15.27,5.81L17.33,4.13L19.87,6.67L18.19,8.73L18.69,9.93L21.33,10.21L21.33,13.79L18.69,14.07L18.19,15.27L19.87,17.33L17.33,19.87L15.27,18.19L14.07,18.69L13.79,21.33L10.21,21.33L9.93,18.69L8.73,18.19L6.67,19.87L4.13,17.33L5.81,15.27L5.31,14.07L2.67,13.79L2.67,10.21L5.31,9.93L5.81,8.73L4.13,6.67L6.67,4.13L8.73,5.81z" android:fillColor="#00000000" android:strokeColor="#FF000000" android:strokeWidth="2" android:strokeLineCap="round" android:strokeLineJoin="round"/>
+    <path android:pathData="M9.1,12a2.9,2.9 0 1 0 5.8,0a2.9,2.9 0 1 0 -5.8,0z" android:fillColor="#00000000" android:strokeColor="#FF000000" android:strokeWidth="2" android:strokeLineCap="round" android:strokeLineJoin="round"/>
+</vector>

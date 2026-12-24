@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Một dòng trong danh sách kéo cuộn của widget: nhãn loại + tiêu đề + chi tiết; nút × xoá thông báo. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/os_item"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/os_widget_card"
+    android:orientation="horizontal">
+    <LinearLayout android:id="@+id/os_item_body" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+        android:orientation="vertical" android:padding="9dp">
+        <TextView android:id="@+id/os_item_from" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:maxLines="1" android:ellipsize="end" android:textColor="#80CBC4" android:textSize="11sp" android:textStyle="bold" />
+        <TextView android:id="@+id/os_item_title" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="1dp" android:maxLines="2" android:ellipsize="end"
+            android:textColor="#FFFFFF" android:textSize="14sp" android:textStyle="bold" />
+        <TextView android:id="@+id/os_item_text" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="1dp" android:maxLines="2" android:ellipsize="end" android:textColor="#D9FFFFFF" android:textSize="12sp" />
+    </LinearLayout>
+    <TextView android:id="@+id/os_item_x" android:layout_width="40dp" android:layout_height="match_parent"
+        android:gravity="center" android:text="✕" android:textColor="#B3FFFFFF" android:textSize="16sp"
+        android:contentDescription="Xoá thông báo này" />
+</LinearLayout>
